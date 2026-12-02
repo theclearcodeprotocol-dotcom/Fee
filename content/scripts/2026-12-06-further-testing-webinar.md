@@ -18,7 +18,7 @@ there's a third option.
 
 ## slide 3
 the further testing system
-testing you can offer in your own clinic, in partnership with Health Beings Diagnostics.
+I've partnered with Health Beings Diagnostics so you can offer testing in your own clinic, and I'll onboard you, train you and support you through every result.
 
 ## slide 4
 what you can offer
@@ -34,7 +34,10 @@ order your codes · activate one when your client is ready · they send their sa
 
 ## slide 6
 what you get
-your logo on the marketing, a results guide for clients, leaflets, a poster, social icons, and partner prices with a suggested client price, so you can see your margin.
+· onboarding and education from me, plus a 1-1 call whenever you need one
+· your logo on the marketing, leaflets and a poster
+· a results guide to help clients read their results
+· partner prices with a suggested client price, so you can see your margin
 
 ## slide 7 (cta)
 free introduction webinar
