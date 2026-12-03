@@ -213,12 +213,14 @@ context.
 
 ## 7. Grade and look
 
-Warm, soft and flattering, to suit the red, pink and cream brand.
+**Keep the lighting as filmed (user, 3 Dec 2026).** No colour grade: no warm grade, and no
+"cooler" correction either (the cooler grade used from 17 Nov to 3 Dec is retired). Only the
+HDR-to-SDR conversion that the phone footage needs, so colours look as they did on the phone.
 
-- Start from `eq=contrast=1.04:saturation=1.05:gamma=1.02,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02`
-  and look at a frame of skin before and after with `timeline_view.py`. Adjust one thing at a
-  time; skin must never go orange or grey.
-- Apply it per segment during video-use extraction, never after concat.
+- If a clip ever looks clearly wrong (very orange, very dark), show the user a before/after frame
+  and ask before changing anything.
+- Any grade the user does ask for is applied per segment during video-use extraction, never
+  after concat.
 
 ## 8. Call to action (optional, only when the user asks)
 

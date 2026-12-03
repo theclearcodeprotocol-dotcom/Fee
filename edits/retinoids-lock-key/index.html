@@ -47,6 +47,9 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#000; }
 .panel.cover .p-main { font-size:64px; }  /* over the source's burned-in title (y≈300-345) */
 .panel.slim .p-main { font-size:58px; }
 #lk { pointer-events:none; }
+.th-in { position:absolute; left:52px; top:410px; width:470px; background:var(--red); color:var(--cream); border-radius:10px; padding:26px 30px 30px; box-shadow:0 22px 60px rgba(40,6,4,.3); }
+.th-ey { font:600 24px/1 var(--sans); letter-spacing:.18em; text-transform:uppercase; color:var(--pink); }
+.th-t { font:900 60px/1.02 var(--serif); letter-spacing:-0.045em; margin-top:14px; }
 .lk-card { position:absolute; left:548px; top:410px; width:480px; background:var(--cream); border-radius:10px; padding:28px 30px 26px;
   box-shadow:0 22px 60px rgba(40,6,4,.28); color:var(--red); }
 .lk-card::after { content:""; position:absolute; inset:9px; border-radius:4px; border:1.5px solid var(--hair-red); pointer-events:none; }
@@ -127,7 +130,7 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#000; }
 <body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="80.033" data-width="1080" data-height="1920">
   <div id="cam">
-    <video id="footage" class="clip" src="footage/retinoids-cut-cool1080.mp4" data-start="0" data-duration="80.033" data-track-index="0"
+    <video id="footage" class="clip" src="footage/retinoids-cut-nat1080.mp4" data-start="0" data-duration="80.033" data-track-index="0"
       playsinline data-has-audio="true"></video>
   </div>
   <div id="scrim" class="clip" data-start="0" data-duration="80.033" data-track-index="1" data-track-kind="graphics" data-layout-allow-overlap></div>
@@ -247,6 +250,7 @@ shot(73.367, 74.300, 1.06);
 shot(74.300, 74.800, 1.0);
 shot(74.800, 80.033, 1.06);
 tl.set(".key", { opacity: 0, x: -30 }, 0); tl.set(".lk-ey, .lk-ti, .chip, .lk-note, .lk-q, .snip, .q-ans, .q-link", { opacity: 0 }, 0); tl.set(".tr, .tl", { scaleY: 0, transformOrigin: "50% 0%" }, 0);
+tl.set("#lk .lk-card:first-child", { clipPath: "inset(0% 100% 0% 0%)" }, 0);
 tl.fromTo("#lk .lk-card:first-child", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.6, ease: "expo.out", immediateRender: false }, 0.050);
 tl.fromTo("#ey0", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.35, ease: "expo.out", immediateRender: false }, 0.250);
 tl.fromTo("#ti0", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.35, ease: "expo.out", immediateRender: false }, 0.300);

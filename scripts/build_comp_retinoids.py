@@ -7,9 +7,12 @@ from pathlib import Path
 
 BOLD = False
 ROOT = Path(__file__).resolve().parent.parent
-NAME = "retinoids-lock-key"
+import os
+VAR = os.environ.get("RET_VARIANT", "main")  # main | a (cold open on the client line) | b (text hook)
+NAME = {"main": "retinoids-lock-key", "a": "retinoids-trial-a", "b": "retinoids-trial-b"}[VAR]
 OUT = ROOT / "edits" / NAME / "index.html"
-data = json.load(open(ROOT / "assets/footage/retinoids-cut.words.json"))
+data = json.load(open(ROOT / ("assets/footage/retinoids-a.words.json" if VAR == "a" else "assets/footage/retinoids-cut.words.json")))
+OFF = data.get("cold", 0.0) if VAR == "a" else 0.0
 W, SEGS = data["words"], data["segments"]
 TOTAL = SEGS[-1]["end"]
 E = html.escape
@@ -20,6 +23,7 @@ def clean(t):
 
 
 def at(word, after=0.0, which="start"):
+    after = max(after, OFF)
     for w in W:
         if w["start"] >= after - 1e-3 and clean(w["text"]) == word:
             return w[which]
@@ -223,11 +227,12 @@ def teeth(cls, t, which):
 
 # initial states
 at_('tl.set(".key", { opacity: 0, x: -30 }, 0); tl.set(".lk-ey, .lk-ti, .chip, .lk-note, .lk-q, .snip, .q-ans, .q-link", { opacity: 0 }, 0); tl.set(".tr, .tl", { scaleY: 0, transformOrigin: "50% 0%" }, 0);', 0)
-at_('tl.fromTo("#lk .lk-card:first-child", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.6, ease: "expo.out", immediateRender: false }, @);', 0.05)
-show("#ey0", 0.25); show("#ti0", 0.3)
+at_('tl.set("#lk .lk-card:first-child", { clipPath: "inset(0% 100% 0% 0%)" }, 0);', 0)
+at_('tl.fromTo("#lk .lk-card:first-child", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.6, ease: "expo.out", immediateRender: false }, @);', OFF + 0.05)
+show("#ey0", OFF + 0.25); show("#ti0", OFF + 0.3)
 # hook: all three keys peek in, the master key glows
 for k, dy in (("k2", 0.4), ("k1", 0.7), ("k0", 1.0)):
-    at_(f'tl.fromTo("#{k}", {{ opacity: 0 }}, {{ opacity: 0.35, duration: 0.3, immediateRender: false }}, @);', dy)
+    at_(f'tl.fromTo("#{k}", {{ opacity: 0 }}, {{ opacity: 0.35, duration: 0.3, immediateRender: false }}, @);', OFF + dy)
 at_('tl.to("#k0", { opacity: 1, duration: 0.3 }, @);', T["rec"] - 2.5)
 at_('tl.to("#k1, #k2", { opacity: 0, duration: 0.3 }, @);', T["rec"] - 2.5)
 # the lock
@@ -265,6 +270,13 @@ at_('tl.to("#lk .lk-card:first-child", { opacity: 0, duration: 0.25 }, @);', T["
 show("#q1", T["asking"] - 0.2); show("#qa", T["still"] - 0.25)
 # end card
 hide("#q1", T["paper"] - 0.25); show("#q2", T["paper"] - 0.1); show("#qf", T["free"] - 0.1); show("#ql", T["link"] - 0.1)
+HOOKTXT = {"a": ("your client asks:", "\u201cwhy is my retinol so slow?\u201d"), "b": ("clear evidence", "retinol vs retinal vs tretinoin")}.get(VAR)
+if HOOKTXT:
+    hend = (OFF if VAR == "a" else at("lock")) + 0.35
+    pops.append(f'<div id="th" class="clip" data-start="0" data-duration="{hend + 0.3:.3f}" data-track-index="21" data-track-kind="graphics" data-layout-allow-overlap>'
+                f'<div class="th-in"><div class="th-ey">{HOOKTXT[0]}</div><div class="th-t">{HOOKTXT[1]}</div></div></div>')
+    at_('tl.fromTo("#th .th-in", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out", immediateRender: false }, @);', 0.0)
+    at_('tl.to("#th .th-in", { opacity: 0, y: -10, duration: 0.25 }, @);', hend)
 pop_js.extend(L)
 endpage = ""
 
@@ -337,6 +349,9 @@ html, body {{ width:1080px; height:1920px; overflow:hidden; background:#000; }}
 .panel.cover .p-main {{ font-size:64px; }}  /* over the source's burned-in title (y≈300-345) */
 .panel.slim .p-main {{ font-size:58px; }}
 #lk {{ pointer-events:none; }}
+.th-in {{ position:absolute; left:52px; top:410px; width:470px; background:var(--red); color:var(--cream); border-radius:10px; padding:26px 30px 30px; box-shadow:0 22px 60px rgba(40,6,4,.3); }}
+.th-ey {{ font:600 24px/1 var(--sans); letter-spacing:.18em; text-transform:uppercase; color:var(--pink); }}
+.th-t {{ font:900 60px/1.02 var(--serif); letter-spacing:-0.045em; margin-top:14px; }}
 .lk-card {{ position:absolute; left:548px; top:410px; width:480px; background:var(--cream); border-radius:10px; padding:28px 30px 26px;
   box-shadow:0 22px 60px rgba(40,6,4,.28); color:var(--red); }}
 .lk-card::after {{ content:""; position:absolute; inset:9px; border-radius:4px; border:1.5px solid var(--hair-red); pointer-events:none; }}
@@ -417,7 +432,7 @@ html, body {{ width:1080px; height:1920px; overflow:hidden; background:#000; }}
 <body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{TOTAL:.3f}" data-width="1080" data-height="1920">
   <div id="cam">
-    <video id="footage" class="clip" src="footage/retinoids-cut-cool1080.mp4" data-start="0" data-duration="{TOTAL:.3f}" data-track-index="0"
+    <video id="footage" class="clip" src="{"footage/retinoids-a.mp4" if VAR == "a" else "footage/retinoids-cut-nat1080.mp4"}" data-start="0" data-duration="{TOTAL:.3f}" data-track-index="0"
       playsinline data-has-audio="true"></video>
   </div>
   <div id="scrim" class="clip" data-start="0" data-duration="{TOTAL:.3f}" data-track-index="1" data-track-kind="graphics" data-layout-allow-overlap></div>

@@ -30,7 +30,8 @@ function info(p, platform) {
     publicationDate: { dateTime: zoned(p.scheduledFor).local, timezone: TZ },
     shortener: false, smartLinkData: { ids: [] }, text: p.captions[platform] ?? "",
     ...(platform === "instagram"
-      ? { instagramData: { type: p.format === "reel" ? "REEL" : "POST", showReelOnFeed: true } }
+      // trialReel: an Instagram trial reel, shown to non-followers first (repurposed hook tests)
+      ? { instagramData: { type: p.format === "reel" ? (p.trialReel ? "TRIAL_REEL" : "REEL") : "POST", showReelOnFeed: true } }
       // Metricool refuses a TikTok post without tiktokData.title; for a TikTok video the title is
       // its caption, so it is the approved TikTok caption, unchanged.
       : { tiktokData: { title: (p.captions[platform] ?? "").slice(0, 2200), privacyOption: "PUBLIC_TO_EVERYONE", disableComment: false, disableDuet: false, disableStitch: false, autoAddMusic: p.format === "carousel", photoCoverIndex: 0 } }),

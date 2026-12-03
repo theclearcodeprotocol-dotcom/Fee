@@ -126,7 +126,8 @@ for beat, s, e, run in spans:
                 "quote": " ".join(w["text"] for w in run), "output_start": round(t, 3)})
     t += e - s
 edl = {"version": 1, "sources": {CLIP: str(Path(f"raw/{CLIP}.mp4").resolve())},
-       "ranges": out, "grade": "eq=contrast=1.04:saturation=1.05:gamma=1.02,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02"
+       "ranges": out, "grade": "null"  # no grade: keep the lighting as filmed (user, 3 Dec 2026)
+                
                  + (",scale=1440:2560:flags=lanczos" if CLIP in ("launch-step2", "plan-step1", "nurture-step3", "evidence-step", "newhome", "why-created", "retinoids") else ""),
        "overlays": [], "total_duration_s": round(t, 3)}
 json.dump(edl, open(edit / f"edl_{CLIP}.json", "w"), indent=2)
