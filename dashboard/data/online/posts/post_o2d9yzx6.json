@@ -17,8 +17,22 @@
     "instagram",
     "tiktok"
   ],
+  "results": {
+    "instagram": {
+      "at": "2026-11-21T21:58:00Z",
+      "id": 437059611,
+      "ok": true,
+      "url": "https://app.metricool.com/planner/calendar?blogId=7976989&openWithPostUuid=5912960803477602486"
+    },
+    "tiktok": {
+      "at": "2026-11-21T21:58:00Z",
+      "id": 437059684,
+      "ok": true,
+      "url": "https://app.metricool.com/planner/calendar?blogId=7976989&openWithPostUuid=-5160552441348863243"
+    }
+  },
   "scheduledFor": "2026-11-23T12:30:00.000Z",
-  "status": "approved",
+  "status": "in_metricool",
   "tiktokTitle": "you've done the courses. so why isn't your acne programme full?",
   "title": "why i created the clear code protocol"
 }
