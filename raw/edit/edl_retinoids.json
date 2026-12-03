@@ -1,0 +1,245 @@
+{
+  "version": 1,
+  "sources": {
+    "retinoids": "/home/user/Fee/raw/retinoids.mp4"
+  },
+  "ranges": [
+    {
+      "source": "retinoids",
+      "start": 0.16,
+      "end": 1.77,
+      "beat": "HOOK",
+      "quote": "Every retinoid is a key,",
+      "output_start": 0.0,
+      "output_duration": 1.633
+    },
+    {
+      "source": "retinoids",
+      "start": 1.94,
+      "end": 3.97,
+      "beat": "HOOK",
+      "quote": "but only one of them fits the lock.",
+      "output_start": 1.633,
+      "output_duration": 2.033
+    },
+    {
+      "source": "retinoids",
+      "start": 4.14,
+      "end": 11.55,
+      "beat": "LOCKS",
+      "quote": "So inside every skin cell, there is retinoic acid receptors. So think of them as locks. When the right key",
+      "output_start": 3.667,
+      "output_duration": 7.433
+    },
+    {
+      "source": "retinoids",
+      "start": 11.76,
+      "end": 12.35,
+      "beat": "LOCKS",
+      "quote": "turns,",
+      "output_start": 11.1,
+      "output_duration": 0.6
+    },
+    {
+      "source": "retinoids",
+      "start": 12.48,
+      "end": 14.07,
+      "beat": "LOCKS",
+      "quote": "they then switch on the gene",
+      "output_start": 11.7,
+      "output_duration": 1.6
+    },
+    {
+      "source": "retinoids",
+      "start": 14.26,
+      "end": 16.449,
+      "beat": "LOCKS",
+      "quote": "for a faster cell turnover",
+      "output_start": 13.3,
+      "output_duration": 2.2
+    },
+    {
+      "source": "retinoids",
+      "start": 16.6,
+      "end": 17.81,
+      "beat": "LOCKS",
+      "quote": "and new collagen,",
+      "output_start": 15.5,
+      "output_duration": 1.233
+    },
+    {
+      "source": "retinoids",
+      "start": 18.02,
+      "end": 22.51,
+      "beat": "LOCKS",
+      "quote": "which switches off ones that are driving the inflammation and pigmentation.",
+      "output_start": 16.733,
+      "output_duration": 4.5
+    },
+    {
+      "source": "retinoids",
+      "start": 22.46,
+      "end": 29.51,
+      "beat": "TRETINOIN",
+      "quote": "So tretinoin is the master key. It is retinoic acid itself, which means that it's already cut.",
+      "output_start": 21.233,
+      "output_duration": 7.067
+    },
+    {
+      "source": "retinoids",
+      "start": 30.0,
+      "end": 35.97,
+      "beat": "TRETINOIN",
+      "quote": "It fits the lock straight away, which means that it's faster and stronger, but it is also the most irritating.",
+      "output_start": 28.3,
+      "output_duration": 6.0
+    },
+    {
+      "source": "retinoids",
+      "start": 36.44,
+      "end": 39.17,
+      "beat": "RETINAL",
+      "quote": "Then think of retinal as an undercut key.",
+      "output_start": 34.3,
+      "output_duration": 2.733
+    },
+    {
+      "source": "retinoids",
+      "start": 39.56,
+      "end": 43.33,
+      "beat": "RETINAL",
+      "quote": "The skin's own enzymes have to cut it once before it fits.",
+      "output_start": 37.033,
+      "output_duration": 3.8
+    },
+    {
+      "source": "retinoids",
+      "start": 43.48,
+      "end": 46.93,
+      "beat": "RETINAL",
+      "quote": "So it works faster than retinol, but has a lesser",
+      "output_start": 40.833,
+      "output_duration": 3.467
+    },
+    {
+      "source": "retinoids",
+      "start": 47.26,
+      "end": 48.75,
+      "beat": "RETINAL",
+      "quote": "risk of irritation",
+      "output_start": 44.3,
+      "output_duration": 1.5
+    },
+    {
+      "source": "retinoids",
+      "start": 48.94,
+      "end": 49.99,
+      "beat": "RETINAL",
+      "quote": "than tretinoin.",
+      "output_start": 45.8,
+      "output_duration": 1.067
+    },
+    {
+      "source": "retinoids",
+      "start": 50.1,
+      "end": 51.41,
+      "beat": "RETINOL",
+      "quote": "A little potency",
+      "output_start": 46.867,
+      "output_duration": 1.333
+    },
+    {
+      "source": "retinoids",
+      "start": 51.54,
+      "end": 53.81,
+      "beat": "RETINOL",
+      "quote": "of retinol is lost at every cut,",
+      "output_start": 48.2,
+      "output_duration": 2.3
+    },
+    {
+      "source": "retinoids",
+      "start": 54.12,
+      "end": 57.61,
+      "beat": "RETINOL",
+      "quote": "but this means for your clients, it is the gentlest, and it is the best",
+      "output_start": 50.5,
+      "output_duration": 3.5
+    },
+    {
+      "source": "retinoids",
+      "start": 57.74,
+      "end": 58.75,
+      "beat": "RETINOL",
+      "quote": "place to start.",
+      "output_start": 54.0,
+      "output_duration": 1.033
+    },
+    {
+      "source": "retinoids",
+      "start": 58.92,
+      "end": 64.57,
+      "beat": "CLIENT",
+      "quote": "So when your client is asking why their retinol is taking so long and want to jump to tretinoin,",
+      "output_start": 55.033,
+      "output_duration": 5.667
+    },
+    {
+      "source": "retinoids",
+      "start": 64.94,
+      "end": 67.97,
+      "beat": "CLIENT",
+      "quote": "tell them that their skin is still cutting the key.",
+      "output_start": 60.7,
+      "output_duration": 3.033
+    },
+    {
+      "source": "retinoids",
+      "start": 68.44,
+      "end": 73.99,
+      "beat": "CTA",
+      "quote": "Our full Retinoids 101 paper has the lock and key analogy inside,",
+      "output_start": 63.733,
+      "output_duration": 5.567
+    },
+    {
+      "source": "retinoids",
+      "start": 74.34,
+      "end": 78.39,
+      "beat": "CTA",
+      "quote": "as well as everything you need to equip your clients to start in",
+      "output_start": 69.3,
+      "output_duration": 4.067
+    },
+    {
+      "source": "retinoids",
+      "start": 78.62,
+      "end": 79.53,
+      "beat": "CTA",
+      "quote": "a vitamin A",
+      "output_start": 73.367,
+      "output_duration": 0.933
+    },
+    {
+      "source": "retinoids",
+      "start": 79.68,
+      "end": 80.17,
+      "beat": "CTA",
+      "quote": "journey.",
+      "output_start": 74.3,
+      "output_duration": 0.5
+    },
+    {
+      "source": "retinoids",
+      "start": 80.36,
+      "end": 85.59,
+      "beat": "CTA",
+      "quote": "And you can read it free for the first seven days. The link is in our bio to join us.",
+      "output_start": 74.8,
+      "output_duration": 5.233
+    }
+  ],
+  "grade": "eq=contrast=1.04:saturation=1.05:gamma=1.02,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,scale=1440:2560:flags=lanczos",
+  "overlays": [],
+  "total_duration_s": 80.033
+}
