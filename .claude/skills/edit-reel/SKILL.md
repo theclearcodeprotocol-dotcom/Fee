@@ -48,6 +48,7 @@ read and written with the **ArtifactData** tool.
 - Follow the house style: hook in the first 3 seconds, pacing, captions, pop-ups, sound and
   the `c.` watermark. Run `npm run check` and look at snapshots, as the repo CLAUDE.md
   requires.
+- Make the reel cover (my-editing-style 7b) and upload it with the video; set `cover` on the post.
 - Render, then run `scripts/master.sh exports/<slug>_render.mp4 exports/<slug>.mp4`. Use
   `exports/<slug>_phone.mp4` as the posting file.
 - Send the user the phone version with SendUserFile so they can watch it, and tell them what

@@ -29,6 +29,8 @@ function info(p, platform) {
     media: p.media, mediaAltText: [], providers: [{ network: platform }],
     publicationDate: { dateTime: zoned(p.scheduledFor).local, timezone: TZ },
     shortener: false, smartLinkData: { ids: [] }, text: p.captions[platform] ?? "",
+    // reel cover with the hook on it (grid tile); Metricool ignores it for personal TikTok accounts
+    ...(p.format === "reel" && p.cover ? { videoThumbnailUrl: p.cover } : {}),
     ...(platform === "instagram"
       // trialReel: an Instagram trial reel, shown to non-followers first (repurposed hook tests)
       ? { instagramData: { type: p.format === "reel" ? (p.trialReel ? "TRIAL_REEL" : "REEL") : "POST", showReelOnFeed: true } }

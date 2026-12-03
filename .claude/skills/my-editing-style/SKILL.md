@@ -222,6 +222,19 @@ HDR-to-SDR conversion that the phone footage needs, so colours look as they did 
 - Any grade the user does ask for is applied per segment during video-use extraction, never
   after concat.
 
+## 7b. Reel cover (every reel, no exceptions)
+
+The grid tile is the reel's shop window (user, 3 Dec 2026: covers with no words, or a blank first
+frame, give strangers no reason to tap). Every reel ships with a cover image:
+
+- 1080×1920 JPG: a still of the user from the reel (natural lighting, eyes on the lens) with the
+  hook as text in a red brand panel, inside the 3:4 grid crop (y 240–1680) and clear of the face.
+- The text names the payoff for a stranger, e.g. "why your client's retinol is so slow", not a
+  label like "be honest." or a bare title. Under 8 words.
+- Upload it to "Cleo - ready to post" next to the video and put its direct link on the post as
+  `cover` (`posts-ready.mjs` sends it to Metricool as `videoThumbnailUrl`).
+- Never let Instagram pick the first frame: an opening animation is often a blank card.
+
 ## 8. Call to action (optional, only when the user asks)
 
 Keep this ready but don't add it by default.

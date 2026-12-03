@@ -36,6 +36,11 @@ item by `queuedAt`. It holds a hook template, the original transcript and its ni
   1. ArtifactData `list` on `hooks`, favouring high-`views` templates in a relevant niche.
   2. ArtifactData `get` on `trending`/`state`, taking items tagged `"hook potential"` first.
   3. Write 3 options and choose the strongest.
+- Write hooks for strangers, not followers: name a problem a specialist has right now ("your
+  client stopped their retinol after 2 weeks. here's what to say"), not a label or an in-joke.
+  November reels lost 65–84% in the first 3 seconds; the best held (65%) was a direct question.
+- Balance the calendar about 2 value posts (Clear Evidence tips, client explanations, myth
+  busters) to 1 promo post (Protocol, offers). Don't reuse a hook's wording from the last month.
 - Every hook: under 12 words, lower-case, in the brand voice (`brand/BRAND.md`: between
   professional and playful, feminine, bold, warm).
 - The audience is skin and acne specialists and clinic owners: The Clear Code Protocol
