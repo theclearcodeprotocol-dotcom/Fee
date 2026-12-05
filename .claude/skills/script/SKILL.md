@@ -41,6 +41,10 @@ item by `queuedAt`. It holds a hook template, the original transcript and its ni
   November reels lost 65–84% in the first 3 seconds; the best held (65%) was a direct question.
 - Balance the calendar about 2 value posts (Clear Evidence tips, client explanations, myth
   busters) to 1 promo post (Protocol, offers). Don't reuse a hook's wording from the last month.
+- **Remakes and repurposes go 4–6 weeks after the original** (user, 5 Dec 2026: "so it doesn't feel
+  repetitive"). A carousel, re-cut or new version made from an earlier reel is never scheduled
+  within 4 weeks of it, and gets a fresh hook and cover. Instagram trial reels are the exception:
+  they only reach non-followers, so they can go out within days.
 - Every hook: under 12 words, lower-case, in the brand voice (`brand/BRAND.md`: between
   professional and playful, feminine, bold, warm).
 - The audience is skin and acne specialists and clinic owners: The Clear Code Protocol

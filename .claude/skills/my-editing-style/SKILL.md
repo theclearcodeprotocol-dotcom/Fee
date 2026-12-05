@@ -235,6 +235,12 @@ frame, give strangers no reason to tap). Every reel ships with a cover image:
   `cover` (`posts-ready.mjs` sends it to Metricool as `videoThumbnailUrl`).
 - Never let Instagram pick the first frame: an opening animation is often a blank card.
 
+## 7c. Repurposing
+
+When one clip becomes several posts (carousel, re-cuts, stories, trial reels), schedule each remake
+4–6 weeks after the original, with a new hook and cover (user, 5 Dec 2026). Stories that point to
+the new reel and trial reels (non-followers only) can go out the same week.
+
 ## 8. Call to action (optional, only when the user asks)
 
 Keep this ready but don't add it by default.
