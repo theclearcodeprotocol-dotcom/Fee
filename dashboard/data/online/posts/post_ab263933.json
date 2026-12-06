@@ -17,8 +17,22 @@
     "instagram",
     "tiktok"
   ],
+  "results": {
+    "instagram": {
+      "at": "2026-12-03T17:24:00Z",
+      "id": 452922972,
+      "ok": true,
+      "url": "https://app.metricool.com/planner/calendar?blogId=7976989&openWithPostUuid=-4490936876103350383"
+    },
+    "tiktok": {
+      "at": "2026-12-03T17:26:00Z",
+      "id": 452925038,
+      "ok": true,
+      "url": "https://app.metricool.com/planner/calendar?blogId=7976989&openWithPostUuid=-4283553187127604610"
+    }
+  },
   "scheduledFor": "2026-12-03T18:00:00.000Z",
-  "status": "approved",
+  "status": "in_metricool",
   "tiktokTitle": "every retinoid is a key, but only one fits the lock",
   "title": "clear evidence: retinoids, the lock and the keys"
 }
