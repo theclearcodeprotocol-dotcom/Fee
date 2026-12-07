@@ -1,4 +1,6 @@
 {
+  "approvalKey": "02c250c45f77ff",
+  "approvedAt": "2026-12-07T07:34:43.126Z",
   "calendarEntryId": "cal_cd5b5ec6",
   "captionSource": "edited",
   "captions": {
@@ -20,7 +22,7 @@
     "instagram",
     "tiktok"
   ],
-  "scheduledFor": "2026-12-06T20:00:00.000Z",
-  "status": "pending_approval",
+  "scheduledFor": "2026-12-07T10:00:00.000Z",
+  "status": "approved",
   "title": "webinar: you're invited (further testing system, 7 Dec)"
 }
