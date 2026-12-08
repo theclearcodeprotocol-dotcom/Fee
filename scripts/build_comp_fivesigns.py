@@ -151,7 +151,7 @@ pop(0.0, n1 - 0.15, panel("5 signs you're ready", "Is the clear code protocol fo
 pop(n1 - 0.08, sv - n1 - 0.1, card("5 signs you're ready", "".join(
     f'<div class="tx row" data-at="{t - 0.05:.3f}"><i>{num}</i>{txt}</div>' for t, num, txt in rows), cls="list"),
     sound="click-soft", vol=0.15)
-pop(sv - 0.05, TOTAL - sv + 0.03, panel("Save time. Get back to treating clients.", "The clear code protocol", "link in bio", cls="slim"),
+pop(sv - 0.05, TOTAL - sv + 0.03, panel("The clear code protocol", "Get back to treating clients.", "link in bio", cls="slim"),
     sound="click-soft", vol=0.15, fade_out=False)
 endpage = ""
 
