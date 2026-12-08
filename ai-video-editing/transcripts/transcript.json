@@ -1,1424 +1,656 @@
 [
   {
     "id": "w0",
-    "text": "Every",
-    "start": 0.2,
+    "text": "Is",
+    "start": 0.3,
     "end": 0.4
   },
   {
     "id": "w1",
-    "text": "retinoid",
+    "text": "the",
     "start": 0.44,
-    "end": 1
+    "end": 0.52
   },
   {
     "id": "w2",
-    "text": "is",
-    "start": 1.18,
-    "end": 1.28
+    "text": "Clear",
+    "start": 0.58,
+    "end": 0.8
   },
   {
     "id": "w3",
-    "text": "a",
-    "start": 1.34,
-    "end": 1.38
+    "text": "Code",
+    "start": 0.88,
+    "end": 1.12
   },
   {
     "id": "w4",
-    "text": "key,",
-    "start": 1.46,
-    "end": 1.7
+    "text": "protocol",
+    "start": 1.18,
+    "end": 1.6
   },
   {
     "id": "w5",
-    "text": "but",
-    "start": 1.98,
-    "end": 2.12
+    "text": "for",
+    "start": 1.66,
+    "end": 1.78
   },
   {
     "id": "w6",
-    "text": "only",
-    "start": 2.2,
-    "end": 2.46
+    "text": "you?",
+    "start": 1.86,
+    "end": 2.06
   },
   {
     "id": "w7",
-    "text": "one",
-    "start": 2.52,
-    "end": 2.62
+    "text": "Here",
+    "start": 2.6,
+    "end": 2.72
   },
   {
     "id": "w8",
-    "text": "of",
-    "start": 2.66,
-    "end": 2.74
+    "text": "are",
+    "start": 2.72,
+    "end": 2.84
   },
   {
     "id": "w9",
-    "text": "them",
-    "start": 2.8,
-    "end": 3
+    "text": "five",
+    "start": 2.92,
+    "end": 3.18
   },
   {
     "id": "w10",
-    "text": "fits",
-    "start": 3.06,
-    "end": 3.36
+    "text": "signs",
+    "start": 3.26,
+    "end": 3.62
   },
   {
     "id": "w11",
-    "text": "the",
-    "start": 3.4,
-    "end": 3.48
+    "text": "to",
+    "start": 3.68,
+    "end": 3.76
   },
   {
     "id": "w12",
-    "text": "lock.",
-    "start": 3.54,
-    "end": 3.9
+    "text": "show",
+    "start": 3.82,
+    "end": 4
   },
   {
     "id": "w13",
-    "text": "So",
-    "start": 4.18,
-    "end": 4.32
+    "text": "that",
+    "start": 4.04,
+    "end": 4.14
   },
   {
     "id": "w14",
-    "text": "inside",
-    "start": 4.42,
-    "end": 4.92
+    "text": "you're",
+    "start": 4.18,
+    "end": 4.3
   },
   {
     "id": "w15",
-    "text": "every",
-    "start": 5,
-    "end": 5.2
+    "text": "ready.",
+    "start": 4.32,
+    "end": 4.46
   },
   {
     "id": "w16",
-    "text": "skin",
-    "start": 5.28,
-    "end": 5.5
+    "text": "Number",
+    "start": 4.86,
+    "end": 5.1
   },
   {
     "id": "w17",
-    "text": "cell,",
-    "start": 5.58,
-    "end": 5.84
+    "text": "one,",
+    "start": 5.22,
+    "end": 5.4
   },
   {
     "id": "w18",
-    "text": "there",
-    "start": 6.04,
-    "end": 6.22
+    "text": "you're",
+    "start": 5.62,
+    "end": 5.74
   },
   {
     "id": "w19",
-    "text": "is",
-    "start": 6.32,
-    "end": 6.62
+    "text": "seeing",
+    "start": 5.8,
+    "end": 6.06
   },
   {
     "id": "w20",
-    "text": "retinoic",
-    "start": 6.7,
-    "end": 7.36
+    "text": "acne",
+    "start": 6.16,
+    "end": 6.4
   },
   {
     "id": "w21",
-    "text": "acid",
-    "start": 7.44,
-    "end": 7.82
+    "text": "clients",
+    "start": 6.46,
+    "end": 6.76
   },
   {
     "id": "w22",
-    "text": "receptors.",
-    "start": 7.88,
-    "end": 8.6
+    "text": "regularly,",
+    "start": 6.82,
+    "end": 7.36
   },
   {
     "id": "w23",
-    "text": "So",
-    "start": 8.7,
-    "end": 8.82
+    "text": "but",
+    "start": 7.58,
+    "end": 7.66
   },
   {
     "id": "w24",
-    "text": "think",
-    "start": 8.9,
-    "end": 9.1
+    "text": "there's",
+    "start": 7.7,
+    "end": 7.86
   },
   {
     "id": "w25",
-    "text": "of",
-    "start": 9.16,
-    "end": 9.24
+    "text": "no",
+    "start": 7.9,
+    "end": 8.06
   },
   {
     "id": "w26",
-    "text": "them",
-    "start": 9.3,
-    "end": 9.5
+    "text": "system",
+    "start": 8.119,
+    "end": 8.44
   },
   {
     "id": "w27",
-    "text": "as",
-    "start": 9.58,
-    "end": 9.7
+    "text": "behind",
+    "start": 8.5,
+    "end": 8.84
   },
   {
     "id": "w28",
-    "text": "locks.",
-    "start": 9.78,
-    "end": 10.2
+    "text": "how",
+    "start": 8.88,
+    "end": 9.02
   },
   {
     "id": "w29",
-    "text": "When",
-    "start": 10.38,
-    "end": 10.54
+    "text": "you",
+    "start": 9.06,
+    "end": 9.16
   },
   {
     "id": "w30",
-    "text": "the",
-    "start": 10.58,
-    "end": 10.68
+    "text": "treat",
+    "start": 9.22,
+    "end": 9.38
   },
   {
     "id": "w31",
-    "text": "right",
-    "start": 10.74,
-    "end": 11.06
+    "text": "them.",
+    "start": 9.44,
+    "end": 9.6
   },
   {
     "id": "w32",
-    "text": "key",
-    "start": 11.14,
-    "end": 11.48
+    "text": "Two,",
+    "start": 9.94,
+    "end": 10.2
   },
   {
     "id": "w33",
-    "text": "turns,",
-    "start": 11.8,
-    "end": 12.28
+    "text": "you",
+    "start": 10.68,
+    "end": 10.78
   },
   {
     "id": "w34",
-    "text": "they",
-    "start": 12.52,
-    "end": 12.68
+    "text": "build",
+    "start": 10.86,
+    "end": 11.26
   },
   {
     "id": "w35",
-    "text": "then",
-    "start": 12.72,
-    "end": 12.94
+    "text": "the",
+    "start": 11.32,
+    "end": 11.4
   },
   {
     "id": "w36",
-    "text": "switch",
-    "start": 13.04,
-    "end": 13.36
+    "text": "plan",
+    "start": 11.46,
+    "end": 12.26
   },
   {
     "id": "w37",
-    "text": "on",
-    "start": 13.42,
-    "end": 13.52
+    "text": "with",
+    "start": 12.32,
+    "end": 12.48
   },
   {
     "id": "w38",
-    "text": "the",
-    "start": 13.56,
-    "end": 13.68
+    "text": "every",
+    "start": 12.6,
+    "end": 12.92
   },
   {
     "id": "w39",
-    "text": "gene",
-    "start": 13.72,
-    "end": 14
+    "text": "new",
+    "start": 13.16,
+    "end": 13.52
   },
   {
     "id": "w40",
-    "text": "for",
-    "start": 14.3,
-    "end": 14.52
+    "text": "client",
+    "start": 13.58,
+    "end": 14.04
   },
   {
     "id": "w41",
-    "text": "a",
-    "start": 14.56,
-    "end": 14.64
+    "text": "you",
+    "start": 14.08,
+    "end": 14.18
   },
   {
     "id": "w42",
-    "text": "faster",
-    "start": 14.7,
-    "end": 15.16
+    "text": "see.",
+    "start": 14.24,
+    "end": 14.46
   },
   {
     "id": "w43",
-    "text": "cell",
-    "start": 15.3,
-    "end": 15.56
+    "text": "Number",
+    "start": 14.6,
+    "end": 14.82
   },
   {
     "id": "w44",
-    "text": "turnover",
-    "start": 15.64,
-    "end": 16.379
+    "text": "three,",
+    "start": 14.88,
+    "end": 15.16
   },
   {
     "id": "w45",
-    "text": "and",
-    "start": 16.64,
-    "end": 16.84
+    "text": "clients",
+    "start": 15.72,
+    "end": 16.04
   },
   {
     "id": "w46",
-    "text": "new",
-    "start": 16.98,
-    "end": 17.14
+    "text": "drift",
+    "start": 16.079,
+    "end": 16.4
   },
   {
     "id": "w47",
-    "text": "collagen,",
-    "start": 17.2,
-    "end": 17.74
+    "text": "off",
+    "start": 16.46,
+    "end": 16.76
   },
   {
     "id": "w48",
-    "text": "which",
-    "start": 18.06,
-    "end": 18.28
+    "text": "before",
+    "start": 16.82,
+    "end": 17.16
   },
   {
     "id": "w49",
-    "text": "switches",
-    "start": 18.36,
-    "end": 18.74
+    "text": "you've",
+    "start": 17.22,
+    "end": 17.4
   },
   {
     "id": "w50",
-    "text": "off",
-    "start": 18.8,
-    "end": 18.92
+    "text": "even",
+    "start": 17.5,
+    "end": 17.74
   },
   {
     "id": "w51",
-    "text": "ones",
-    "start": 18.96,
-    "end": 19.24
+    "text": "seen",
+    "start": 17.82,
+    "end": 18.1
   },
   {
     "id": "w52",
-    "text": "that",
-    "start": 19.28,
-    "end": 19.42
+    "text": "results.",
+    "start": 18.18,
+    "end": 18.58
   },
   {
     "id": "w53",
-    "text": "are",
-    "start": 19.44,
-    "end": 19.58
+    "text": "Number",
+    "start": 18.96,
+    "end": 19.2
   },
   {
     "id": "w54",
-    "text": "driving",
-    "start": 19.62,
-    "end": 20.22
+    "text": "four,",
+    "start": 19.28,
+    "end": 19.54
   },
   {
     "id": "w55",
-    "text": "the",
-    "start": 20.26,
-    "end": 20.36
+    "text": "you'd",
+    "start": 20.4,
+    "end": 20.54
   },
   {
     "id": "w56",
-    "text": "inflammation",
-    "start": 20.4,
-    "end": 21.22
+    "text": "like",
+    "start": 20.58,
+    "end": 20.74
   },
   {
     "id": "w57",
-    "text": "and",
-    "start": 21.28,
-    "end": 21.46
+    "text": "to",
+    "start": 20.8,
+    "end": 20.88
   },
   {
     "id": "w58",
-    "text": "pigmentation.",
-    "start": 21.64,
-    "end": 22.44
+    "text": "offer",
+    "start": 20.94,
+    "end": 21.14
   },
   {
     "id": "w59",
-    "text": "So",
-    "start": 22.5,
-    "end": 22.72
+    "text": "a",
+    "start": 21.2,
+    "end": 21.26
   },
   {
     "id": "w60",
-    "text": "tretinoin",
-    "start": 22.76,
-    "end": 23.48
+    "text": "program",
+    "start": 21.32,
+    "end": 21.94
   },
   {
     "id": "w61",
-    "text": "is",
-    "start": 23.58,
-    "end": 23.72
+    "text": "and",
+    "start": 22.58,
+    "end": 22.72
   },
   {
     "id": "w62",
-    "text": "the",
-    "start": 23.88,
-    "end": 24
+    "text": "not",
+    "start": 22.78,
+    "end": 23
   },
   {
     "id": "w63",
-    "text": "master",
-    "start": 24.04,
-    "end": 24.44
+    "text": "one",
+    "start": 23.06,
+    "end": 23.2
   },
   {
     "id": "w64",
-    "text": "key.",
-    "start": 24.48,
-    "end": 24.78
+    "text": "session",
+    "start": 23.26,
+    "end": 23.54
   },
   {
     "id": "w65",
-    "text": "It",
-    "start": 24.96,
-    "end": 25.12
+    "text": "at",
+    "start": 23.56,
+    "end": 23.62
   },
   {
     "id": "w66",
-    "text": "is",
-    "start": 25.24,
-    "end": 25.38
+    "text": "a",
+    "start": 23.66,
+    "end": 23.7
   },
   {
     "id": "w67",
-    "text": "retinoic",
-    "start": 25.44,
-    "end": 26.02
+    "text": "time.",
+    "start": 23.78,
+    "end": 24.12
   },
   {
     "id": "w68",
-    "text": "acid",
-    "start": 26.16,
-    "end": 26.52
+    "text": "Number",
+    "start": 24.62,
+    "end": 24.9
   },
   {
     "id": "w69",
-    "text": "itself,",
-    "start": 26.68,
-    "end": 27.34
+    "text": "five,",
+    "start": 24.98,
+    "end": 25.46
   },
   {
     "id": "w70",
-    "text": "which",
-    "start": 27.54,
-    "end": 27.74
+    "text": "you",
+    "start": 26.24,
+    "end": 26.32
   },
   {
     "id": "w71",
-    "text": "means",
-    "start": 27.82,
-    "end": 28.14
+    "text": "want",
+    "start": 26.36,
+    "end": 26.54
   },
   {
     "id": "w72",
-    "text": "that",
-    "start": 28.18,
-    "end": 28.28
+    "text": "the",
+    "start": 26.58,
+    "end": 26.66
   },
   {
     "id": "w73",
-    "text": "it's",
-    "start": 28.32,
-    "end": 28.54
+    "text": "structure",
+    "start": 26.72,
+    "end": 27.08
   },
   {
     "id": "w74",
-    "text": "already",
-    "start": 28.64,
-    "end": 29.04
+    "text": "done",
+    "start": 27.14,
+    "end": 27.34
   },
   {
     "id": "w75",
-    "text": "cut.",
-    "start": 29.1,
-    "end": 29.44
+    "text": "for",
+    "start": 27.42,
+    "end": 27.64
   },
   {
     "id": "w76",
-    "text": "It",
-    "start": 30.04,
-    "end": 30.16
+    "text": "you",
+    "start": 27.72,
+    "end": 27.94
   },
   {
     "id": "w77",
-    "text": "fits",
-    "start": 30.22,
-    "end": 30.44
+    "text": "and",
+    "start": 28.34,
+    "end": 28.46
   },
   {
     "id": "w78",
-    "text": "the",
-    "start": 30.48,
-    "end": 30.56
+    "text": "not",
+    "start": 28.5,
+    "end": 28.66
   },
   {
     "id": "w79",
-    "text": "lock",
-    "start": 30.6,
-    "end": 30.78
+    "text": "just",
+    "start": 28.72,
+    "end": 28.9
   },
   {
     "id": "w80",
-    "text": "straight",
-    "start": 30.86,
-    "end": 31.14
+    "text": "another",
+    "start": 28.96,
+    "end": 29.26
   },
   {
     "id": "w81",
-    "text": "away,",
-    "start": 31.2,
-    "end": 31.46
+    "text": "course",
+    "start": 29.32,
+    "end": 29.64
   },
   {
     "id": "w82",
-    "text": "which",
-    "start": 31.58,
-    "end": 31.74
+    "text": "that's",
+    "start": 29.68,
+    "end": 29.86
   },
   {
     "id": "w83",
-    "text": "means",
-    "start": 31.8,
-    "end": 32
+    "text": "going",
+    "start": 29.88,
+    "end": 29.98
   },
   {
     "id": "w84",
-    "text": "that",
-    "start": 32.02,
-    "end": 32.1
+    "text": "to",
+    "start": 30,
+    "end": 30.12
   },
   {
     "id": "w85",
-    "text": "it's",
-    "start": 32.14,
-    "end": 32.28
+    "text": "educate",
+    "start": 30.2,
+    "end": 30.72
   },
   {
     "id": "w86",
-    "text": "faster",
-    "start": 32.34,
-    "end": 32.78
+    "text": "you,",
+    "start": 30.8,
+    "end": 30.9
   },
   {
     "id": "w87",
-    "text": "and",
-    "start": 32.8,
-    "end": 32.9
+    "text": "which",
+    "start": 31.02,
+    "end": 31.16
   },
   {
     "id": "w88",
-    "text": "stronger,",
-    "start": 33,
-    "end": 33.46
+    "text": "is",
+    "start": 31.22,
+    "end": 31.3
   },
   {
     "id": "w89",
-    "text": "but",
-    "start": 33.56,
-    "end": 33.66
+    "text": "going",
+    "start": 31.34,
+    "end": 31.42
   },
   {
     "id": "w90",
-    "text": "it",
-    "start": 33.7,
-    "end": 33.76
+    "text": "to",
+    "start": 31.46,
+    "end": 31.56
   },
   {
     "id": "w91",
-    "text": "is",
-    "start": 33.84,
-    "end": 34.02
+    "text": "save",
+    "start": 31.64,
+    "end": 31.92
   },
   {
     "id": "w92",
-    "text": "also",
-    "start": 34.1,
-    "end": 34.44
+    "text": "you",
+    "start": 32,
+    "end": 32.119
   },
   {
     "id": "w93",
-    "text": "the",
-    "start": 34.52,
-    "end": 34.62
+    "text": "time",
+    "start": 32.22,
+    "end": 32.619
   },
   {
     "id": "w94",
-    "text": "most",
-    "start": 34.68,
-    "end": 35.02
+    "text": "so",
+    "start": 32.98,
+    "end": 33.1
   },
   {
     "id": "w95",
-    "text": "irritating.",
-    "start": 35.12,
-    "end": 35.9
+    "text": "you",
+    "start": 33.2,
+    "end": 33.28
   },
   {
     "id": "w96",
-    "text": "Then",
-    "start": 36.48,
-    "end": 36.66
+    "text": "can",
+    "start": 33.32,
+    "end": 33.46
   },
   {
     "id": "w97",
-    "text": "think",
-    "start": 36.72,
-    "end": 36.96
+    "text": "get",
+    "start": 33.5,
+    "end": 33.66
   },
   {
     "id": "w98",
-    "text": "of",
-    "start": 37.02,
-    "end": 37.12
+    "text": "back",
+    "start": 33.7,
+    "end": 33.88
   },
   {
     "id": "w99",
-    "text": "retinal",
-    "start": 37.18,
-    "end": 37.8
+    "text": "to",
+    "start": 33.94,
+    "end": 34.02
   },
   {
     "id": "w100",
-    "text": "as",
-    "start": 37.84,
-    "end": 37.92
+    "text": "what",
+    "start": 34.08,
+    "end": 34.24
   },
   {
     "id": "w101",
-    "text": "an",
-    "start": 37.94,
-    "end": 38.1
+    "text": "you",
+    "start": 34.32,
+    "end": 34.46
   },
   {
     "id": "w102",
-    "text": "undercut",
-    "start": 38.18,
-    "end": 38.72
+    "text": "do",
+    "start": 34.52,
+    "end": 34.7
   },
   {
     "id": "w103",
-    "text": "key.",
-    "start": 38.82,
-    "end": 39.1
+    "text": "best,",
+    "start": 34.76,
+    "end": 35.28
   },
   {
     "id": "w104",
-    "text": "The",
-    "start": 39.6,
-    "end": 39.68
+    "text": "which",
+    "start": 35.56,
+    "end": 35.68
   },
   {
     "id": "w105",
-    "text": "skin's",
-    "start": 39.74,
-    "end": 40.12
+    "text": "is",
+    "start": 35.74,
+    "end": 35.82
   },
   {
     "id": "w106",
-    "text": "own",
-    "start": 40.2,
-    "end": 40.44
+    "text": "treating",
+    "start": 35.88,
+    "end": 36.22
   },
   {
     "id": "w107",
-    "text": "enzymes",
-    "start": 40.52,
-    "end": 41.12
+    "text": "your",
+    "start": 36.26,
+    "end": 36.34
   },
   {
     "id": "w108",
-    "text": "have",
-    "start": 41.2,
-    "end": 41.42
-  },
-  {
-    "id": "w109",
-    "text": "to",
-    "start": 41.48,
-    "end": 41.56
-  },
-  {
-    "id": "w110",
-    "text": "cut",
-    "start": 41.6,
-    "end": 41.76
-  },
-  {
-    "id": "w111",
-    "text": "it",
-    "start": 41.8,
-    "end": 41.9
-  },
-  {
-    "id": "w112",
-    "text": "once",
-    "start": 41.96,
-    "end": 42.26
-  },
-  {
-    "id": "w113",
-    "text": "before",
-    "start": 42.3,
-    "end": 42.58
-  },
-  {
-    "id": "w114",
-    "text": "it",
-    "start": 42.62,
-    "end": 42.72
-  },
-  {
-    "id": "w115",
-    "text": "fits.",
-    "start": 42.76,
-    "end": 43.26
-  },
-  {
-    "id": "w116",
-    "text": "So",
-    "start": 43.52,
-    "end": 43.7
-  },
-  {
-    "id": "w117",
-    "text": "it",
-    "start": 43.76,
-    "end": 43.86
-  },
-  {
-    "id": "w118",
-    "text": "works",
-    "start": 43.92,
-    "end": 44.32
-  },
-  {
-    "id": "w119",
-    "text": "faster",
-    "start": 44.4,
-    "end": 44.84
-  },
-  {
-    "id": "w120",
-    "text": "than",
-    "start": 44.88,
-    "end": 45.02
-  },
-  {
-    "id": "w121",
-    "text": "retinol,",
-    "start": 45.08,
-    "end": 45.58
-  },
-  {
-    "id": "w122",
-    "text": "but",
-    "start": 45.72,
-    "end": 45.86
-  },
-  {
-    "id": "w123",
-    "text": "has",
-    "start": 45.92,
-    "end": 46.16
-  },
-  {
-    "id": "w124",
-    "text": "a",
-    "start": 46.24,
-    "end": 46.28
-  },
-  {
-    "id": "w125",
-    "text": "lesser",
-    "start": 46.36,
-    "end": 46.86
-  },
-  {
-    "id": "w126",
-    "text": "risk",
-    "start": 47.3,
-    "end": 47.64
-  },
-  {
-    "id": "w127",
-    "text": "of",
-    "start": 47.72,
-    "end": 47.84
-  },
-  {
-    "id": "w128",
-    "text": "irritation",
-    "start": 47.9,
-    "end": 48.68
-  },
-  {
-    "id": "w129",
-    "text": "than",
-    "start": 48.98,
-    "end": 49.18
-  },
-  {
-    "id": "w130",
-    "text": "tretinoin.",
-    "start": 49.36,
-    "end": 49.92
-  },
-  {
-    "id": "w131",
-    "text": "A",
-    "start": 50.14,
-    "end": 50.18
-  },
-  {
-    "id": "w132",
-    "text": "little",
-    "start": 50.24,
-    "end": 50.52
-  },
-  {
-    "id": "w133",
-    "text": "potency",
-    "start": 50.58,
-    "end": 51.34
-  },
-  {
-    "id": "w134",
-    "text": "of",
-    "start": 51.58,
-    "end": 51.68
-  },
-  {
-    "id": "w135",
-    "text": "retinol",
-    "start": 51.74,
-    "end": 52.26
-  },
-  {
-    "id": "w136",
-    "text": "is",
-    "start": 52.48,
-    "end": 52.6
-  },
-  {
-    "id": "w137",
-    "text": "lost",
-    "start": 52.66,
-    "end": 52.88
-  },
-  {
-    "id": "w138",
-    "text": "at",
-    "start": 52.92,
-    "end": 53
-  },
-  {
-    "id": "w139",
-    "text": "every",
-    "start": 53.04,
-    "end": 53.26
-  },
-  {
-    "id": "w140",
-    "text": "cut,",
-    "start": 53.38,
-    "end": 53.74
-  },
-  {
-    "id": "w141",
-    "text": "but",
-    "start": 54.16,
-    "end": 54.3
-  },
-  {
-    "id": "w142",
-    "text": "this",
-    "start": 54.34,
-    "end": 54.54
-  },
-  {
-    "id": "w143",
-    "text": "means",
-    "start": 54.58,
-    "end": 54.8
-  },
-  {
-    "id": "w144",
-    "text": "for",
-    "start": 54.84,
-    "end": 54.88
-  },
-  {
-    "id": "w145",
-    "text": "your",
-    "start": 54.92,
-    "end": 55
-  },
-  {
-    "id": "w146",
-    "text": "clients,",
-    "start": 55.04,
-    "end": 55.38
-  },
-  {
-    "id": "w147",
-    "text": "it",
-    "start": 55.52,
-    "end": 55.58
-  },
-  {
-    "id": "w148",
-    "text": "is",
-    "start": 55.58,
-    "end": 55.7
-  },
-  {
-    "id": "w149",
-    "text": "the",
-    "start": 55.74,
-    "end": 55.84
-  },
-  {
-    "id": "w150",
-    "text": "gentlest,",
-    "start": 55.88,
-    "end": 56.42
-  },
-  {
-    "id": "w151",
-    "text": "and",
-    "start": 56.54,
-    "end": 56.62
-  },
-  {
-    "id": "w152",
-    "text": "it",
-    "start": 56.66,
-    "end": 56.72
-  },
-  {
-    "id": "w153",
-    "text": "is",
-    "start": 56.78,
-    "end": 56.9
-  },
-  {
-    "id": "w154",
-    "text": "the",
-    "start": 56.94,
-    "end": 57.08
-  },
-  {
-    "id": "w155",
-    "text": "best",
-    "start": 57.12,
-    "end": 57.54
-  },
-  {
-    "id": "w156",
-    "text": "place",
-    "start": 57.78,
-    "end": 58.1
-  },
-  {
-    "id": "w157",
-    "text": "to",
-    "start": 58.18,
-    "end": 58.28
-  },
-  {
-    "id": "w158",
-    "text": "start.",
-    "start": 58.34,
-    "end": 58.68
-  },
-  {
-    "id": "w159",
-    "text": "So",
-    "start": 58.96,
-    "end": 59.08
-  },
-  {
-    "id": "w160",
-    "text": "when",
-    "start": 59.12,
-    "end": 59.28
-  },
-  {
-    "id": "w161",
-    "text": "your",
-    "start": 59.3,
-    "end": 59.42
-  },
-  {
-    "id": "w162",
-    "text": "client",
-    "start": 59.48,
-    "end": 59.94
-  },
-  {
-    "id": "w163",
-    "text": "is",
-    "start": 60,
-    "end": 60.14
-  },
-  {
-    "id": "w164",
-    "text": "asking",
-    "start": 60.24,
-    "end": 60.64
-  },
-  {
-    "id": "w165",
-    "text": "why",
-    "start": 60.7,
-    "end": 60.88
-  },
-  {
-    "id": "w166",
-    "text": "their",
-    "start": 60.98,
-    "end": 61.12
-  },
-  {
-    "id": "w167",
-    "text": "retinol",
-    "start": 61.16,
-    "end": 61.64
-  },
-  {
-    "id": "w168",
-    "text": "is",
-    "start": 61.7,
-    "end": 61.82
-  },
-  {
-    "id": "w169",
-    "text": "taking",
-    "start": 61.88,
-    "end": 62.26
-  },
-  {
-    "id": "w170",
-    "text": "so",
-    "start": 62.36,
-    "end": 62.52
-  },
-  {
-    "id": "w171",
-    "text": "long",
-    "start": 62.58,
-    "end": 62.82
-  },
-  {
-    "id": "w172",
-    "text": "and",
-    "start": 62.9,
-    "end": 63
-  },
-  {
-    "id": "w173",
-    "text": "want",
-    "start": 63.04,
-    "end": 63.2
-  },
-  {
-    "id": "w174",
-    "text": "to",
-    "start": 63.24,
-    "end": 63.36
-  },
-  {
-    "id": "w175",
-    "text": "jump",
-    "start": 63.42,
-    "end": 63.68
-  },
-  {
-    "id": "w176",
-    "text": "to",
-    "start": 63.72,
-    "end": 63.8
-  },
-  {
-    "id": "w177",
-    "text": "tretinoin,",
-    "start": 63.82,
-    "end": 64.5
-  },
-  {
-    "id": "w178",
-    "text": "tell",
-    "start": 64.98,
-    "end": 65.2
-  },
-  {
-    "id": "w179",
-    "text": "them",
-    "start": 65.26,
-    "end": 65.5
-  },
-  {
-    "id": "w180",
-    "text": "that",
-    "start": 65.66,
-    "end": 65.8
-  },
-  {
-    "id": "w181",
-    "text": "their",
-    "start": 65.82,
-    "end": 66
-  },
-  {
-    "id": "w182",
-    "text": "skin",
-    "start": 66.06,
-    "end": 66.48
-  },
-  {
-    "id": "w183",
-    "text": "is",
-    "start": 66.54,
-    "end": 66.66
-  },
-  {
-    "id": "w184",
-    "text": "still",
-    "start": 66.7,
-    "end": 66.96
-  },
-  {
-    "id": "w185",
-    "text": "cutting",
-    "start": 67.14,
-    "end": 67.48
-  },
-  {
-    "id": "w186",
-    "text": "the",
-    "start": 67.52,
-    "end": 67.62
-  },
-  {
-    "id": "w187",
-    "text": "key.",
-    "start": 67.66,
-    "end": 67.9
-  },
-  {
-    "id": "w188",
-    "text": "Our",
-    "start": 68.48,
-    "end": 68.68
-  },
-  {
-    "id": "w189",
-    "text": "full",
-    "start": 68.76,
-    "end": 69
-  },
-  {
-    "id": "w190",
-    "text": "Retinoids",
-    "start": 69.14,
-    "end": 69.72
-  },
-  {
-    "id": "w191",
-    "text": "101",
-    "start": 69.94,
-    "end": 70.48
-  },
-  {
-    "id": "w192",
-    "text": "paper",
-    "start": 70.58,
-    "end": 71.04
-  },
-  {
-    "id": "w193",
-    "text": "has",
-    "start": 71.18,
-    "end": 71.44
-  },
-  {
-    "id": "w194",
-    "text": "the",
-    "start": 71.62,
-    "end": 71.7
-  },
-  {
-    "id": "w195",
-    "text": "lock",
-    "start": 71.76,
-    "end": 71.94
-  },
-  {
-    "id": "w196",
-    "text": "and",
-    "start": 71.98,
-    "end": 72.1
-  },
-  {
-    "id": "w197",
-    "text": "key",
-    "start": 72.2,
-    "end": 72.5
-  },
-  {
-    "id": "w198",
-    "text": "analogy",
-    "start": 72.56,
-    "end": 73.12
-  },
-  {
-    "id": "w199",
-    "text": "inside,",
-    "start": 73.18,
-    "end": 73.92
-  },
-  {
-    "id": "w200",
-    "text": "as",
-    "start": 74.38,
-    "end": 74.52
-  },
-  {
-    "id": "w201",
-    "text": "well",
-    "start": 74.58,
-    "end": 74.76
-  },
-  {
-    "id": "w202",
-    "text": "as",
-    "start": 74.82,
-    "end": 74.94
-  },
-  {
-    "id": "w203",
-    "text": "everything",
-    "start": 75,
-    "end": 75.44
-  },
-  {
-    "id": "w204",
-    "text": "you",
-    "start": 75.52,
-    "end": 75.64
-  },
-  {
-    "id": "w205",
-    "text": "need",
-    "start": 75.7,
-    "end": 76.06
-  },
-  {
-    "id": "w206",
-    "text": "to",
-    "start": 76.12,
-    "end": 76.22
-  },
-  {
-    "id": "w207",
-    "text": "equip",
-    "start": 76.28,
-    "end": 76.66
-  },
-  {
-    "id": "w208",
-    "text": "your",
-    "start": 76.72,
-    "end": 76.86
-  },
-  {
-    "id": "w209",
-    "text": "clients",
-    "start": 76.9,
-    "end": 77.54
-  },
-  {
-    "id": "w210",
-    "text": "to",
-    "start": 77.66,
-    "end": 77.76
-  },
-  {
-    "id": "w211",
-    "text": "start",
-    "start": 77.82,
-    "end": 78.16
-  },
-  {
-    "id": "w212",
-    "text": "in",
-    "start": 78.22,
-    "end": 78.32
-  },
-  {
-    "id": "w213",
-    "text": "a",
-    "start": 78.66,
-    "end": 78.7
-  },
-  {
-    "id": "w214",
-    "text": "vitamin",
-    "start": 78.76,
-    "end": 79.2
-  },
-  {
-    "id": "w215",
-    "text": "A",
-    "start": 79.32,
-    "end": 79.46
-  },
-  {
-    "id": "w216",
-    "text": "journey.",
-    "start": 79.72,
-    "end": 80.1
-  },
-  {
-    "id": "w217",
-    "text": "And",
-    "start": 80.4,
-    "end": 80.5
-  },
-  {
-    "id": "w218",
-    "text": "you",
-    "start": 80.56,
-    "end": 80.64
-  },
-  {
-    "id": "w219",
-    "text": "can",
-    "start": 80.7,
-    "end": 80.82
-  },
-  {
-    "id": "w220",
-    "text": "read",
-    "start": 80.86,
-    "end": 81.02
-  },
-  {
-    "id": "w221",
-    "text": "it",
-    "start": 81.06,
-    "end": 81.16
-  },
-  {
-    "id": "w222",
-    "text": "free",
-    "start": 81.24,
-    "end": 81.5
-  },
-  {
-    "id": "w223",
-    "text": "for",
-    "start": 81.68,
-    "end": 81.78
-  },
-  {
-    "id": "w224",
-    "text": "the",
-    "start": 81.82,
-    "end": 81.92
-  },
-  {
-    "id": "w225",
-    "text": "first",
-    "start": 82,
-    "end": 82.42
-  },
-  {
-    "id": "w226",
-    "text": "seven",
-    "start": 82.62,
-    "end": 82.92
-  },
-  {
-    "id": "w227",
-    "text": "days.",
-    "start": 83,
-    "end": 83.32
-  },
-  {
-    "id": "w228",
-    "text": "The",
-    "start": 83.42,
-    "end": 83.5
-  },
-  {
-    "id": "w229",
-    "text": "link",
-    "start": 83.56,
-    "end": 83.84
-  },
-  {
-    "id": "w230",
-    "text": "is",
-    "start": 83.9,
-    "end": 83.98
-  },
-  {
-    "id": "w231",
-    "text": "in",
-    "start": 84.04,
-    "end": 84.12
-  },
-  {
-    "id": "w232",
-    "text": "our",
-    "start": 84.16,
-    "end": 84.28
-  },
-  {
-    "id": "w233",
-    "text": "bio",
-    "start": 84.32,
-    "end": 84.68
-  },
-  {
-    "id": "w234",
-    "text": "to",
-    "start": 84.78,
-    "end": 84.86
-  },
-  {
-    "id": "w235",
-    "text": "join",
-    "start": 84.92,
-    "end": 85.14
-  },
-  {
-    "id": "w236",
-    "text": "us.",
-    "start": 85.22,
-    "end": 85.52
+    "text": "clients.",
+    "start": 36.4,
+    "end": 36.6
   }
 ]

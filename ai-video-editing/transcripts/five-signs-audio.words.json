@@ -1,0 +1,547 @@
+[
+  {
+    "text": "Is",
+    "start": 0.3,
+    "end": 0.4
+  },
+  {
+    "text": "the",
+    "start": 0.44,
+    "end": 0.52
+  },
+  {
+    "text": "Clear",
+    "start": 0.58,
+    "end": 0.8
+  },
+  {
+    "text": "Code",
+    "start": 0.88,
+    "end": 1.12
+  },
+  {
+    "text": "protocol",
+    "start": 1.18,
+    "end": 1.6
+  },
+  {
+    "text": "for",
+    "start": 1.66,
+    "end": 1.78
+  },
+  {
+    "text": "you?",
+    "start": 1.86,
+    "end": 2.06
+  },
+  {
+    "text": "Here",
+    "start": 2.6,
+    "end": 2.72
+  },
+  {
+    "text": "are",
+    "start": 2.72,
+    "end": 2.84
+  },
+  {
+    "text": "five",
+    "start": 2.92,
+    "end": 3.18
+  },
+  {
+    "text": "signs",
+    "start": 3.26,
+    "end": 3.62
+  },
+  {
+    "text": "to",
+    "start": 3.68,
+    "end": 3.76
+  },
+  {
+    "text": "show",
+    "start": 3.82,
+    "end": 4
+  },
+  {
+    "text": "that",
+    "start": 4.04,
+    "end": 4.14
+  },
+  {
+    "text": "you're",
+    "start": 4.18,
+    "end": 4.3
+  },
+  {
+    "text": "ready.",
+    "start": 4.32,
+    "end": 4.46
+  },
+  {
+    "text": "Number",
+    "start": 4.86,
+    "end": 5.1
+  },
+  {
+    "text": "one,",
+    "start": 5.22,
+    "end": 5.4
+  },
+  {
+    "text": "you're",
+    "start": 5.62,
+    "end": 5.74
+  },
+  {
+    "text": "seeing",
+    "start": 5.8,
+    "end": 6.06
+  },
+  {
+    "text": "acne",
+    "start": 6.16,
+    "end": 6.4
+  },
+  {
+    "text": "clients",
+    "start": 6.46,
+    "end": 6.76
+  },
+  {
+    "text": "regularly,",
+    "start": 6.82,
+    "end": 7.36
+  },
+  {
+    "text": "but",
+    "start": 7.58,
+    "end": 7.66
+  },
+  {
+    "text": "there's",
+    "start": 7.7,
+    "end": 7.86
+  },
+  {
+    "text": "no",
+    "start": 7.9,
+    "end": 8.06
+  },
+  {
+    "text": "system",
+    "start": 8.119,
+    "end": 8.44
+  },
+  {
+    "text": "behind",
+    "start": 8.5,
+    "end": 8.84
+  },
+  {
+    "text": "how",
+    "start": 8.88,
+    "end": 9.02
+  },
+  {
+    "text": "you",
+    "start": 9.06,
+    "end": 9.16
+  },
+  {
+    "text": "treat",
+    "start": 9.22,
+    "end": 9.38
+  },
+  {
+    "text": "them.",
+    "start": 9.44,
+    "end": 9.6
+  },
+  {
+    "text": "Two,",
+    "start": 9.94,
+    "end": 10.2
+  },
+  {
+    "text": "you",
+    "start": 10.68,
+    "end": 10.78
+  },
+  {
+    "text": "build",
+    "start": 10.86,
+    "end": 11.26
+  },
+  {
+    "text": "the",
+    "start": 11.32,
+    "end": 11.4
+  },
+  {
+    "text": "plan",
+    "start": 11.46,
+    "end": 12.26
+  },
+  {
+    "text": "with",
+    "start": 12.32,
+    "end": 12.48
+  },
+  {
+    "text": "every",
+    "start": 12.6,
+    "end": 12.92
+  },
+  {
+    "text": "new",
+    "start": 13.16,
+    "end": 13.52
+  },
+  {
+    "text": "client",
+    "start": 13.58,
+    "end": 14.04
+  },
+  {
+    "text": "you",
+    "start": 14.08,
+    "end": 14.18
+  },
+  {
+    "text": "see.",
+    "start": 14.24,
+    "end": 14.46
+  },
+  {
+    "text": "Number",
+    "start": 14.6,
+    "end": 14.82
+  },
+  {
+    "text": "three,",
+    "start": 14.88,
+    "end": 15.16
+  },
+  {
+    "text": "clients",
+    "start": 15.72,
+    "end": 16.04
+  },
+  {
+    "text": "drift",
+    "start": 16.079,
+    "end": 16.4
+  },
+  {
+    "text": "off",
+    "start": 16.46,
+    "end": 16.76
+  },
+  {
+    "text": "before",
+    "start": 16.82,
+    "end": 17.16
+  },
+  {
+    "text": "you've",
+    "start": 17.22,
+    "end": 17.4
+  },
+  {
+    "text": "even",
+    "start": 17.5,
+    "end": 17.74
+  },
+  {
+    "text": "seen",
+    "start": 17.82,
+    "end": 18.1
+  },
+  {
+    "text": "results.",
+    "start": 18.18,
+    "end": 18.58
+  },
+  {
+    "text": "Number",
+    "start": 18.96,
+    "end": 19.2
+  },
+  {
+    "text": "four,",
+    "start": 19.28,
+    "end": 19.54
+  },
+  {
+    "text": "you'd",
+    "start": 20.4,
+    "end": 20.54
+  },
+  {
+    "text": "like",
+    "start": 20.58,
+    "end": 20.74
+  },
+  {
+    "text": "to",
+    "start": 20.8,
+    "end": 20.88
+  },
+  {
+    "text": "offer",
+    "start": 20.94,
+    "end": 21.14
+  },
+  {
+    "text": "a",
+    "start": 21.2,
+    "end": 21.26
+  },
+  {
+    "text": "program",
+    "start": 21.32,
+    "end": 21.94
+  },
+  {
+    "text": "and",
+    "start": 22.58,
+    "end": 22.72
+  },
+  {
+    "text": "not",
+    "start": 22.78,
+    "end": 23
+  },
+  {
+    "text": "one",
+    "start": 23.06,
+    "end": 23.2
+  },
+  {
+    "text": "session",
+    "start": 23.26,
+    "end": 23.54
+  },
+  {
+    "text": "at",
+    "start": 23.56,
+    "end": 23.62
+  },
+  {
+    "text": "a",
+    "start": 23.66,
+    "end": 23.7
+  },
+  {
+    "text": "time.",
+    "start": 23.78,
+    "end": 24.12
+  },
+  {
+    "text": "Number",
+    "start": 24.62,
+    "end": 24.9
+  },
+  {
+    "text": "five,",
+    "start": 24.98,
+    "end": 25.46
+  },
+  {
+    "text": "you",
+    "start": 26.24,
+    "end": 26.32
+  },
+  {
+    "text": "want",
+    "start": 26.36,
+    "end": 26.54
+  },
+  {
+    "text": "the",
+    "start": 26.58,
+    "end": 26.66
+  },
+  {
+    "text": "structure",
+    "start": 26.72,
+    "end": 27.08
+  },
+  {
+    "text": "done",
+    "start": 27.14,
+    "end": 27.34
+  },
+  {
+    "text": "for",
+    "start": 27.42,
+    "end": 27.64
+  },
+  {
+    "text": "you",
+    "start": 27.72,
+    "end": 27.94
+  },
+  {
+    "text": "and",
+    "start": 28.34,
+    "end": 28.46
+  },
+  {
+    "text": "not",
+    "start": 28.5,
+    "end": 28.66
+  },
+  {
+    "text": "just",
+    "start": 28.72,
+    "end": 28.9
+  },
+  {
+    "text": "another",
+    "start": 28.96,
+    "end": 29.26
+  },
+  {
+    "text": "course",
+    "start": 29.32,
+    "end": 29.64
+  },
+  {
+    "text": "that's",
+    "start": 29.68,
+    "end": 29.86
+  },
+  {
+    "text": "going",
+    "start": 29.88,
+    "end": 29.98
+  },
+  {
+    "text": "to",
+    "start": 30,
+    "end": 30.12
+  },
+  {
+    "text": "educate",
+    "start": 30.2,
+    "end": 30.72
+  },
+  {
+    "text": "you,",
+    "start": 30.8,
+    "end": 30.9
+  },
+  {
+    "text": "which",
+    "start": 31.02,
+    "end": 31.16
+  },
+  {
+    "text": "is",
+    "start": 31.22,
+    "end": 31.3
+  },
+  {
+    "text": "going",
+    "start": 31.34,
+    "end": 31.42
+  },
+  {
+    "text": "to",
+    "start": 31.46,
+    "end": 31.56
+  },
+  {
+    "text": "save",
+    "start": 31.64,
+    "end": 31.92
+  },
+  {
+    "text": "you",
+    "start": 32,
+    "end": 32.119
+  },
+  {
+    "text": "time",
+    "start": 32.22,
+    "end": 32.619
+  },
+  {
+    "text": "so",
+    "start": 32.98,
+    "end": 33.1
+  },
+  {
+    "text": "you",
+    "start": 33.2,
+    "end": 33.28
+  },
+  {
+    "text": "can",
+    "start": 33.32,
+    "end": 33.46
+  },
+  {
+    "text": "get",
+    "start": 33.5,
+    "end": 33.66
+  },
+  {
+    "text": "back",
+    "start": 33.7,
+    "end": 33.88
+  },
+  {
+    "text": "to",
+    "start": 33.94,
+    "end": 34.02
+  },
+  {
+    "text": "what",
+    "start": 34.08,
+    "end": 34.24
+  },
+  {
+    "text": "you",
+    "start": 34.32,
+    "end": 34.46
+  },
+  {
+    "text": "do",
+    "start": 34.52,
+    "end": 34.7
+  },
+  {
+    "text": "best,",
+    "start": 34.76,
+    "end": 35.28
+  },
+  {
+    "text": "which",
+    "start": 35.56,
+    "end": 35.68
+  },
+  {
+    "text": "is",
+    "start": 35.74,
+    "end": 35.82
+  },
+  {
+    "text": "treating",
+    "start": 35.88,
+    "end": 36.22
+  },
+  {
+    "text": "your",
+    "start": 36.26,
+    "end": 36.34
+  },
+  {
+    "text": "clients.",
+    "start": 36.4,
+    "end": 36.6
+  }
+]

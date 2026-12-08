@@ -1,0 +1,1528 @@
+{
+  "language_code": "eng",
+  "language_probability": 1,
+  "text": "Is the Clear Code protocol for you? Here are five signs to show that you're ready. Number one, you're seeing acne clients regularly, but there's no system behind how you treat them. Two, you build the plan with every new client you see. Number three, clients drift off before you've even seen results. Number four, you'd like to offer a program and not one session at a time. Number five, you want the structure done for you and not just another course that's going to educate you, which is going to save you time so you can get back to what you do best, which is treating your clients.",
+  "words": [
+    {
+      "text": "Is",
+      "start": 0.3,
+      "end": 0.4,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 0.4,
+      "end": 0.44,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "the",
+      "start": 0.44,
+      "end": 0.52,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 0.52,
+      "end": 0.56,
+      "type": "spacing",
+      "logprob": -0.04
+    },
+    {
+      "text": "Clear",
+      "start": 0.58,
+      "end": 0.8,
+      "type": "word",
+      "logprob": -0.04
+    },
+    {
+      "text": " ",
+      "start": 0.8,
+      "end": 0.88,
+      "type": "spacing",
+      "logprob": -0.26
+    },
+    {
+      "text": "Code",
+      "start": 0.88,
+      "end": 1.12,
+      "type": "word",
+      "logprob": -0.26
+    },
+    {
+      "text": " ",
+      "start": 1.12,
+      "end": 1.18,
+      "type": "spacing",
+      "logprob": -0.09
+    },
+    {
+      "text": "protocol",
+      "start": 1.18,
+      "end": 1.6,
+      "type": "word",
+      "logprob": -0.09
+    },
+    {
+      "text": " ",
+      "start": 1.6,
+      "end": 1.66,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "for",
+      "start": 1.66,
+      "end": 1.78,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 1.78,
+      "end": 1.84,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "you?",
+      "start": 1.86,
+      "end": 2.06,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 2.06,
+      "end": 2.6,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "Here",
+      "start": 2.6,
+      "end": 2.72,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 2.72,
+      "end": 2.72,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "are",
+      "start": 2.72,
+      "end": 2.84,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 2.84,
+      "end": 2.92,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "five",
+      "start": 2.92,
+      "end": 3.18,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 3.18,
+      "end": 3.26,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "signs",
+      "start": 3.26,
+      "end": 3.62,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 3.62,
+      "end": 3.68,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "to",
+      "start": 3.68,
+      "end": 3.76,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 3.76,
+      "end": 3.82,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "show",
+      "start": 3.82,
+      "end": 4,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 4,
+      "end": 4.04,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "that",
+      "start": 4.04,
+      "end": 4.14,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 4.14,
+      "end": 4.18,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "you're",
+      "start": 4.18,
+      "end": 4.3,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 4.3,
+      "end": 4.32,
+      "type": "spacing",
+      "logprob": -0.02
+    },
+    {
+      "text": "ready.",
+      "start": 4.32,
+      "end": 4.46,
+      "type": "word",
+      "logprob": -0.01
+    },
+    {
+      "text": " ",
+      "start": 4.46,
+      "end": 4.86,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "Number",
+      "start": 4.86,
+      "end": 5.1,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 5.1,
+      "end": 5.22,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "one,",
+      "start": 5.22,
+      "end": 5.4,
+      "type": "word",
+      "logprob": -0.01
+    },
+    {
+      "text": " ",
+      "start": 5.4,
+      "end": 5.62,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "you're",
+      "start": 5.62,
+      "end": 5.74,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 5.74,
+      "end": 5.8,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "seeing",
+      "start": 5.8,
+      "end": 6.06,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 6.06,
+      "end": 6.16,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "acne",
+      "start": 6.16,
+      "end": 6.4,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 6.4,
+      "end": 6.46,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "clients",
+      "start": 6.46,
+      "end": 6.76,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 6.76,
+      "end": 6.82,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "regularly,",
+      "start": 6.82,
+      "end": 7.36,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 7.36,
+      "end": 7.58,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "but",
+      "start": 7.58,
+      "end": 7.66,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 7.66,
+      "end": 7.7,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "there's",
+      "start": 7.7,
+      "end": 7.86,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 7.86,
+      "end": 7.9,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "no",
+      "start": 7.9,
+      "end": 8.06,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 8.06,
+      "end": 8.119,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "system",
+      "start": 8.119,
+      "end": 8.44,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 8.44,
+      "end": 8.5,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "behind",
+      "start": 8.5,
+      "end": 8.84,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 8.84,
+      "end": 8.88,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "how",
+      "start": 8.88,
+      "end": 9.02,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 9.02,
+      "end": 9.06,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "you",
+      "start": 9.06,
+      "end": 9.16,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 9.16,
+      "end": 9.22,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "treat",
+      "start": 9.22,
+      "end": 9.38,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 9.38,
+      "end": 9.44,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "them.",
+      "start": 9.44,
+      "end": 9.6,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 9.6,
+      "end": 9.94,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "Two,",
+      "start": 9.94,
+      "end": 10.2,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 10.2,
+      "end": 10.68,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "you",
+      "start": 10.68,
+      "end": 10.78,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 10.78,
+      "end": 10.86,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "build",
+      "start": 10.86,
+      "end": 11.26,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 11.26,
+      "end": 11.32,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "the",
+      "start": 11.32,
+      "end": 11.4,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 11.4,
+      "end": 11.46,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "plan",
+      "start": 11.46,
+      "end": 12.26,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 12.26,
+      "end": 12.32,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "with",
+      "start": 12.32,
+      "end": 12.48,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 12.48,
+      "end": 12.6,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "every",
+      "start": 12.6,
+      "end": 12.92,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 12.92,
+      "end": 13.16,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "new",
+      "start": 13.16,
+      "end": 13.52,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 13.52,
+      "end": 13.58,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "client",
+      "start": 13.58,
+      "end": 14.04,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 14.04,
+      "end": 14.08,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "you",
+      "start": 14.08,
+      "end": 14.18,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 14.18,
+      "end": 14.24,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "see.",
+      "start": 14.24,
+      "end": 14.46,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 14.46,
+      "end": 14.6,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "Number",
+      "start": 14.6,
+      "end": 14.82,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 14.82,
+      "end": 14.88,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "three,",
+      "start": 14.88,
+      "end": 15.16,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 15.16,
+      "end": 15.72,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "clients",
+      "start": 15.72,
+      "end": 16.04,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 16.04,
+      "end": 16.079,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "drift",
+      "start": 16.079,
+      "end": 16.4,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 16.4,
+      "end": 16.46,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "off",
+      "start": 16.46,
+      "end": 16.76,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 16.76,
+      "end": 16.82,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "before",
+      "start": 16.82,
+      "end": 17.16,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 17.16,
+      "end": 17.22,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "you've",
+      "start": 17.22,
+      "end": 17.4,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 17.4,
+      "end": 17.5,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "even",
+      "start": 17.5,
+      "end": 17.74,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 17.74,
+      "end": 17.82,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "seen",
+      "start": 17.82,
+      "end": 18.1,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 18.1,
+      "end": 18.18,
+      "type": "spacing",
+      "logprob": -0.01
+    },
+    {
+      "text": "results.",
+      "start": 18.18,
+      "end": 18.58,
+      "type": "word",
+      "logprob": -0.01
+    },
+    {
+      "text": " ",
+      "start": 18.58,
+      "end": 18.96,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "Number",
+      "start": 18.96,
+      "end": 19.2,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 19.2,
+      "end": 19.28,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "four,",
+      "start": 19.28,
+      "end": 19.54,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 19.54,
+      "end": 19.56,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "you'd",
+      "start": 20.4,
+      "end": 20.54,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 20.54,
+      "end": 20.58,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "like",
+      "start": 20.58,
+      "end": 20.74,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 20.74,
+      "end": 20.8,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "to",
+      "start": 20.8,
+      "end": 20.88,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 20.88,
+      "end": 20.94,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "offer",
+      "start": 20.94,
+      "end": 21.14,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 21.14,
+      "end": 21.2,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "a",
+      "start": 21.2,
+      "end": 21.26,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 21.26,
+      "end": 21.32,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "program",
+      "start": 21.32,
+      "end": 21.94,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 21.94,
+      "end": 21.94,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "and",
+      "start": 22.58,
+      "end": 22.72,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 22.72,
+      "end": 22.78,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "not",
+      "start": 22.78,
+      "end": 23,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 23,
+      "end": 23.06,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "one",
+      "start": 23.06,
+      "end": 23.2,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 23.2,
+      "end": 23.26,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "session",
+      "start": 23.26,
+      "end": 23.54,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 23.54,
+      "end": 23.56,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "at",
+      "start": 23.56,
+      "end": 23.62,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 23.62,
+      "end": 23.66,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "a",
+      "start": 23.66,
+      "end": 23.7,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 23.7,
+      "end": 23.78,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "time.",
+      "start": 23.78,
+      "end": 24.12,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 24.12,
+      "end": 24.62,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "Number",
+      "start": 24.62,
+      "end": 24.9,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 24.9,
+      "end": 24.98,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "five,",
+      "start": 24.98,
+      "end": 25.46,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 25.46,
+      "end": 25.46,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "you",
+      "start": 26.24,
+      "end": 26.32,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 26.32,
+      "end": 26.36,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "want",
+      "start": 26.36,
+      "end": 26.54,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 26.54,
+      "end": 26.58,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "the",
+      "start": 26.58,
+      "end": 26.66,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 26.66,
+      "end": 26.72,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "structure",
+      "start": 26.72,
+      "end": 27.08,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 27.08,
+      "end": 27.14,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "done",
+      "start": 27.14,
+      "end": 27.34,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 27.34,
+      "end": 27.42,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "for",
+      "start": 27.42,
+      "end": 27.64,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 27.64,
+      "end": 27.72,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "you",
+      "start": 27.72,
+      "end": 27.94,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 27.94,
+      "end": 28.34,
+      "type": "spacing",
+      "logprob": -0.08
+    },
+    {
+      "text": "and",
+      "start": 28.34,
+      "end": 28.46,
+      "type": "word",
+      "logprob": -0.08
+    },
+    {
+      "text": " ",
+      "start": 28.46,
+      "end": 28.5,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "not",
+      "start": 28.5,
+      "end": 28.66,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 28.66,
+      "end": 28.72,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "just",
+      "start": 28.72,
+      "end": 28.9,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 28.9,
+      "end": 28.96,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "another",
+      "start": 28.96,
+      "end": 29.26,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 29.26,
+      "end": 29.32,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "course",
+      "start": 29.32,
+      "end": 29.64,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 29.64,
+      "end": 29.68,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "that's",
+      "start": 29.68,
+      "end": 29.86,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 29.86,
+      "end": 29.88,
+      "type": "spacing",
+      "logprob": -0.14
+    },
+    {
+      "text": "going",
+      "start": 29.88,
+      "end": 29.98,
+      "type": "word",
+      "logprob": -0.14
+    },
+    {
+      "text": " ",
+      "start": 29.98,
+      "end": 30,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "to",
+      "start": 30,
+      "end": 30.12,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 30.12,
+      "end": 30.2,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "educate",
+      "start": 30.2,
+      "end": 30.72,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 30.72,
+      "end": 30.8,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "you,",
+      "start": 30.8,
+      "end": 30.9,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 30.9,
+      "end": 31.02,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "which",
+      "start": 31.02,
+      "end": 31.16,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 31.16,
+      "end": 31.22,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "is",
+      "start": 31.22,
+      "end": 31.3,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 31.3,
+      "end": 31.34,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "going",
+      "start": 31.34,
+      "end": 31.42,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 31.42,
+      "end": 31.44,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "to",
+      "start": 31.46,
+      "end": 31.56,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 31.56,
+      "end": 31.64,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "save",
+      "start": 31.64,
+      "end": 31.92,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 31.92,
+      "end": 32,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "you",
+      "start": 32,
+      "end": 32.119,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 32.119,
+      "end": 32.22,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "time",
+      "start": 32.22,
+      "end": 32.619,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 32.619,
+      "end": 32.98,
+      "type": "spacing",
+      "logprob": -0.23
+    },
+    {
+      "text": "so",
+      "start": 32.98,
+      "end": 33.1,
+      "type": "word",
+      "logprob": -0.23
+    },
+    {
+      "text": " ",
+      "start": 33.1,
+      "end": 33.18,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "you",
+      "start": 33.2,
+      "end": 33.28,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 33.28,
+      "end": 33.32,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "can",
+      "start": 33.32,
+      "end": 33.46,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 33.46,
+      "end": 33.5,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "get",
+      "start": 33.5,
+      "end": 33.66,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 33.66,
+      "end": 33.7,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "back",
+      "start": 33.7,
+      "end": 33.88,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 33.88,
+      "end": 33.94,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "to",
+      "start": 33.94,
+      "end": 34.02,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 34.02,
+      "end": 34.08,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "what",
+      "start": 34.08,
+      "end": 34.24,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 34.24,
+      "end": 34.32,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "you",
+      "start": 34.32,
+      "end": 34.46,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 34.46,
+      "end": 34.52,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "do",
+      "start": 34.52,
+      "end": 34.7,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 34.7,
+      "end": 34.76,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "best,",
+      "start": 34.76,
+      "end": 35.28,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 35.28,
+      "end": 35.56,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "which",
+      "start": 35.56,
+      "end": 35.68,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 35.68,
+      "end": 35.74,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "is",
+      "start": 35.74,
+      "end": 35.82,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 35.82,
+      "end": 35.88,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "treating",
+      "start": 35.88,
+      "end": 36.22,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 36.22,
+      "end": 36.26,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "your",
+      "start": 36.26,
+      "end": 36.34,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 36.34,
+      "end": 36.4,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "clients.",
+      "start": 36.4,
+      "end": 36.6,
+      "type": "word",
+      "logprob": 0
+    }
+  ],
+  "transcription_id": "xuetyXXGcLSysMfNw8xo",
+  "audio_duration_secs": 36.639
+}

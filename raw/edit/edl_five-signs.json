@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "sources": {
+    "five-signs": "/home/user/Fee/raw/five-signs.mp4"
+  },
+  "ranges": [
+    {
+      "source": "five-signs",
+      "start": 0.26,
+      "end": 2.13,
+      "beat": "HOOK",
+      "quote": "Is the Clear Code protocol for you?",
+      "output_start": 0.0
+    },
+    {
+      "source": "five-signs",
+      "start": 2.56,
+      "end": 4.53,
+      "beat": "SETUP",
+      "quote": "Here are five signs to show that you're ready.",
+      "output_start": 1.87
+    },
+    {
+      "source": "five-signs",
+      "start": 4.82,
+      "end": 9.67,
+      "beat": "S1",
+      "quote": "Number one, you're seeing acne clients regularly, but there's no system behind how you treat them.",
+      "output_start": 3.84
+    },
+    {
+      "source": "five-signs",
+      "start": 9.9,
+      "end": 10.27,
+      "beat": "S2",
+      "quote": "Two,",
+      "output_start": 8.69
+    },
+    {
+      "source": "five-signs",
+      "start": 10.64,
+      "end": 12.99,
+      "beat": "S2",
+      "quote": "you build the plan with every",
+      "output_start": 9.06
+    },
+    {
+      "source": "five-signs",
+      "start": 13.12,
+      "end": 14.53,
+      "beat": "S2",
+      "quote": "new client you see.",
+      "output_start": 11.41
+    },
+    {
+      "source": "five-signs",
+      "start": 14.56,
+      "end": 15.23,
+      "beat": "S3",
+      "quote": "Number three,",
+      "output_start": 12.82
+    },
+    {
+      "source": "five-signs",
+      "start": 15.68,
+      "end": 18.65,
+      "beat": "S3",
+      "quote": "clients drift off before you've even seen results.",
+      "output_start": 13.49
+    },
+    {
+      "source": "five-signs",
+      "start": 18.92,
+      "end": 19.61,
+      "beat": "S4",
+      "quote": "Number four,",
+      "output_start": 16.46
+    },
+    {
+      "source": "five-signs",
+      "start": 20.36,
+      "end": 22.01,
+      "beat": "S4",
+      "quote": "you'd like to offer a program",
+      "output_start": 17.15
+    },
+    {
+      "source": "five-signs",
+      "start": 22.54,
+      "end": 24.19,
+      "beat": "S4",
+      "quote": "and not one session at a time.",
+      "output_start": 18.8
+    },
+    {
+      "source": "five-signs",
+      "start": 24.58,
+      "end": 25.53,
+      "beat": "S5",
+      "quote": "Number five,",
+      "output_start": 20.45
+    },
+    {
+      "source": "five-signs",
+      "start": 26.2,
+      "end": 28.01,
+      "beat": "S5",
+      "quote": "you want the structure done for you",
+      "output_start": 21.4
+    },
+    {
+      "source": "five-signs",
+      "start": 28.3,
+      "end": 30.97,
+      "beat": "S5",
+      "quote": "and not just another course that's going to educate you,",
+      "output_start": 23.21
+    },
+    {
+      "source": "five-signs",
+      "start": 30.98,
+      "end": 32.689,
+      "beat": "CTA",
+      "quote": "which is going to save you time",
+      "output_start": 25.88
+    },
+    {
+      "source": "five-signs",
+      "start": 32.94,
+      "end": 35.35,
+      "beat": "CTA",
+      "quote": "so you can get back to what you do best,",
+      "output_start": 27.589
+    },
+    {
+      "source": "five-signs",
+      "start": 35.52,
+      "end": 36.67,
+      "beat": "CTA",
+      "quote": "which is treating your clients.",
+      "output_start": 29.999
+    }
+  ],
+  "grade": "null,scale=1440:2560:flags=lanczos",
+  "overlays": [],
+  "total_duration_s": 31.149
+}

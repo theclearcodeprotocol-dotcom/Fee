@@ -50,6 +50,11 @@ CLIPS = {  # (beat, first word start, last word end) in source seconds, in outpu
         ("BODY4", 65.18, 68.86),
         ("CTA", 71.66, 85.26),
     ],
+    "five-signs": [  # "is the protocol for you? 5 signs" (filmed 21 Nov, edited 8 Dec), one clean take
+        ("HOOK", 0.30, 2.06), ("SETUP", 2.60, 4.46),
+        ("S1", 4.86, 9.60), ("S2", 9.94, 14.46), ("S3", 14.60, 18.58),
+        ("S4", 18.96, 24.12), ("S5", 24.62, 30.90), ("CTA", 31.02, 36.60),
+    ],
     "retinoids": [  # Clear Evidence: retinoids, the lock and the keys (3 Dec), one clean take
         ("HOOK", 0.20, 3.90),
         ("LOCKS", 4.18, 22.10),
@@ -128,7 +133,7 @@ for beat, s, e, run in spans:
 edl = {"version": 1, "sources": {CLIP: str(Path(f"raw/{CLIP}.mp4").resolve())},
        "ranges": out, "grade": "null"  # no grade: keep the lighting as filmed (user, 3 Dec 2026)
                 
-                 + (",scale=1440:2560:flags=lanczos" if CLIP in ("launch-step2", "plan-step1", "nurture-step3", "evidence-step", "newhome", "why-created", "retinoids") else ""),
+                 + (",scale=1440:2560:flags=lanczos" if CLIP in ("launch-step2", "plan-step1", "nurture-step3", "evidence-step", "newhome", "why-created", "retinoids", "five-signs") else ""),
        "overlays": [], "total_duration_s": round(t, 3)}
 json.dump(edl, open(edit / f"edl_{CLIP}.json", "w"), indent=2)
 for r in out:
