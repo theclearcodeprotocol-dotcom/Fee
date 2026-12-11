@@ -22,7 +22,21 @@
     "instagram",
     "tiktok"
   ],
+  "results": {
+    "instagram": {
+      "at": "2026-12-07T07:33:00Z",
+      "id": 457310909,
+      "ok": true,
+      "url": "https://app.metricool.com/planner/calendar?blogId=7976989&openWithPostUuid=-5549827279411461034"
+    },
+    "tiktok": {
+      "at": "2026-12-07T07:33:00Z",
+      "id": 457310995,
+      "ok": true,
+      "url": "https://app.metricool.com/planner/calendar?blogId=7976989&openWithPostUuid=-6597763494785496622"
+    }
+  },
   "scheduledFor": "2026-12-07T10:00:00.000Z",
-  "status": "approved",
+  "status": "in_metricool",
   "title": "webinar: you're invited (further testing system, 7 Dec)"
 }
