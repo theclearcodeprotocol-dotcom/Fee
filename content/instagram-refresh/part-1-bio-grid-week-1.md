@@ -7,21 +7,19 @@ Account: @theclearcode_ · 757 followers · data from 9 Nov to 12 Dec 2026.
 **Name field** (this is searchable, 30 characters max):
 `the clear code. acne education`
 
-**Bio, option A (recommended)**, 134 characters:
+**Bio (recommended)**, 147 characters:
 ```
 evidence-based acne education for skin specialists 🤍
-simple research + acne programmes for your clinic
-↓ 7 days free in clear evidence
+research, acne programmes and testing for your clinic
+↓ 7 days free · apply for further testing
 ```
 
-**Bio, option B**, 146 characters:
-```
-acne + skin research for skin specialists and clinic owners
-one paper a week, made simple. plus how to run an acne programme
-↓ read free for 7 days
-```
+Category: Education.
 
-Category: Education. Link: your clear evidence free-trial page.
+**Links** (Instagram allows up to 5; the first one shows under the bio):
+1. clear evidence: 7 days free
+2. further testing: apply to offer testing in your clinic (the website application form)
+3. members: log in to order (optional; it saves current members searching for it)
 
 ## 2. grid tidy-up
 
@@ -119,7 +117,7 @@ for skin specialists and acne specialists who want evidence, not trends. start y
 4. three: offer testing in your clinic, so the next step is planned around more information, not a guess.
 5. gut health, allergy and intolerance, women's and men's health. with a results guide to talk your client through it.
 6. testing doesn't diagnose acne, and anything medical still goes to their gp. but it gives you both more to work with.
-7. if you want to offer testing in your clinic, the link's in my bio.
+7. if you want to offer testing in your clinic, you can apply. the link's in my bio.
 
 **Instagram caption:**
 ```
@@ -131,7 +129,7 @@ with the further testing system you can offer gut health testing, allergy and in
 
 testing doesn't diagnose acne and anything medical still goes to their gp, but it gives you both more to work with.
 
-for skin specialists and acne specialists. to offer testing in your skin clinic, link in bio.
+for skin specialists and acne specialists. applications are open to offer testing in your skin clinic, link in bio.
 ```
 
 The pricing reel moves to Mon 21 Dec (week 2).
