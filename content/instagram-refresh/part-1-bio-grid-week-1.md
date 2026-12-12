@@ -109,33 +109,38 @@ sleep and skin is out now and the impact of stress on skin lands this week.
 for skin specialists and acne specialists who want evidence, not trends. start your reading with 7 days free, link in bio.
 ```
 
-### fri 18 dec, 6pm · running an acne programme · voiceover on a screen recording
-**Hook:** pricing your acne programme? it has to cover these 3 things.
-
-**Visual:** screen recording of the Price Your Programme workbook with the figures hidden. Record the voiceover on the clip-on mic.
+### fri 18 dec, 6pm · running an acne programme (further testing) · talking head with text
+**Hook:** your acne client isn't improving. you have three options.
 
 **Say:**
-1. pricing your acne programme? it has to cover these 3 things.
-2. your time: every consultation and treatment in the programme.
-3. products: what your client uses at home and in clinic.
-4. check-ins: the support between appointments. it's the part that's easiest to forget, and the part that keeps clients going.
-5. add those up first, then decide what the programme is worth.
-6. save this for when you price yours.
+1. your acne client isn't improving. you have three options.
+2. one: keep guessing. change the products, change the plan and hope.
+3. two: send them away, and lose them.
+4. three: offer testing in your clinic, so the next step is planned around more information, not a guess.
+5. gut health, allergy and intolerance, women's and men's health. with a results guide to talk your client through it.
+6. testing doesn't diagnose acne, and anything medical still goes to their gp. but it gives you both more to work with.
+7. if you want to offer testing in your clinic, the link's in my bio.
 
 **Instagram caption:**
 ```
-pricing your acne programme? start here 🤍
+your acne client isn't improving. what do you do next? 🤍
 
-a programme price isn't just your session price added up. it has to cover three things:
+when a plan stalls it can feel like there are only two options: keep guessing with products or send the client away. there's a third: offer testing in your own clinic, so the next step is planned around more information, not a guess.
 
-1. your time: every consultation and treatment in the programme
-2. products: what your client uses at home and in clinic
-3. check-ins: the support between appointments, the part that's easiest to forget
+with the further testing system you can offer gut health testing, allergy and intolerance testing and women's and men's health testing, with a results guide to talk your client through it and support from me along the way.
 
-add those up first, then decide what the programme is worth.
+testing doesn't diagnose acne and anything medical still goes to their gp, but it gives you both more to work with.
 
-save this for when you price yours. for skin specialists and acne specialists running an acne programme in their skin clinic.
+for skin specialists and acne specialists. to offer testing in your skin clinic, link in bio.
 ```
+
+The pricing reel moves to Mon 21 Dec (week 2).
+
+## further testing system in the rotation
+- About 1 post in 3 mentions testing, always taught first: when to suggest it, how to talk a client through results, what each test can and can't tell you.
+- The sales slot (1 in every 4 or 5 posts) alternates between the further testing system and clear evidence or the protocol.
+- Wording stays careful: testing doesn't diagnose acne, medical questions go to the GP, and the sensitivity (bioresonance) screening is a non-diagnostic wellness overview.
+- Highlights get a "testing" cover.
 
 ## still to come (part 2)
 Week 2 plan · highlight covers · Canva reel cover and text style · filming tips sheet · the 3 themes written up.
