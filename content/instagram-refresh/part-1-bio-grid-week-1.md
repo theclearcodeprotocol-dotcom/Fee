@@ -5,13 +5,20 @@ Account: @theclearcode_ · 757 followers · data from 9 Nov to 12 Dec 2026.
 ## 1. new bio
 
 **Name field** (this is searchable, 30 characters max):
-`the clear code. acne education`
+`the clear code. skin education`
 
-**Bio (recommended)**, 147 characters:
+**Bio, option A (recommended)**, 137 characters:
 ```
-evidence-based acne education for skin specialists 🤍
-research, acne programmes and testing for your clinic
-↓ 7 days free · apply for further testing
+evidence-based education for skin specialists 🤍
+acne programme framework + further testing for clinics
+↓ 7 days free · apply for testing
+```
+
+**Bio, option B** (names the three offers), 119 characters:
+```
+skin education, backed by research 🤍
+clear evidence · the clear code protocol · further testing
+for skin specialists ↓
 ```
 
 Category: Education.

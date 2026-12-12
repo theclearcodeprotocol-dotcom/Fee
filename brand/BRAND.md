@@ -42,3 +42,9 @@ Pairings used in the guide: pink on red, red on pink, red on cream, cream on red
 
 When real logo files (PNG/SVG) arrive, put them in `assets/brand/` and use them instead of
 typeset versions.
+
+## The three offers (say each one right)
+
+- **clear evidence**: evidence-based education for the whole skin industry, not only acne. One graded research paper a week as a 5-minute read. 7 days free.
+- **the clear code protocol**: an acne framework for building a premium acne programme in your clinic (plan, launch, nurture).
+- **the further testing system**: lets skin specialists offer further testing in their own clinics. Specialists apply on the website application form; members log in on the website to order.
