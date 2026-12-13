@@ -33,6 +33,16 @@ skill (`.claude/skills/trending/`) pulls the week's skincare news (trade press, 
 Google Drive folder, then edit in the house style, then save to "Cleo - ready to post", then
 attach to the post in Cleo's scheduler.
 
+## Iris — The Clear Code Clinic (clients, not practitioners)
+
+Iris is the clinic's content assistant, with her own dashboard: **https://claude.ai/artifact/BKU7xnMuQjsVaMZivHM89D**
+(a copy of Cleo's page in the deeper clinic colours, with its own separate database). Her
+commands are the clinic versions of Cleo's: `/clinic-script`, `/clinic-metricool`,
+`/clinic-competitors`, `/clinic-trending` and `/clinic-edit` (in `.claude/skills/clinic-*`).
+They are written for clients in and around Frome with acne, rosacea and dermatitis, never
+practitioners. Never mix the two: Cleo's commands only touch Cleo's page and Iris's only touch
+Iris's. Fee films only on Tuesday, Wednesday or Friday.
+
 ## Transcripts — ElevenLabs
 
 Transcribe speech with ElevenLabs Speech-to-Text (Scribe), not local whisper:
