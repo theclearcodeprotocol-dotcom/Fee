@@ -5,6 +5,10 @@ description: Iris's /metricool for The Clear Code Clinic. Pull the clinic's Inst
 
 # /clinic-metricool — Iris's version of /metricool
 
+> **Not in use (13 Dec 2026):** Metricool's free plan only covers @theclearcode_, so the clinic
+> schedules through Buffer instead. Use `/clinic-buffer`. Keep this file only in case Fee
+> upgrades Metricool later.
+
 Follow `.claude/skills/metricool/SKILL.md`, with these changes. Where they disagree, this file
 wins.
 
