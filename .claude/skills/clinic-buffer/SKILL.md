@@ -8,7 +8,10 @@ description: Iris's scheduler for The Clear Code Clinic. Send the posts Fee appr
 The clinic uses **Buffer's free plan**, not Metricool (Metricool's free plan only covers
 @theclearcode_, which stays with Cleo). Buffer is reached with the Buffer connector tools
 (`mcp__Buffer__*`). Account: theclearcodeprotocol@gmail.com, organisation "My organization"
-(`6b1ef269cc529a4dd77bcdd5`), timezone Europe/London.
+(`6b1ef269cc529a4dd77bcdd5`), timezone Europe/London. Connected 13 Dec 2026: Instagram
+@theclearcode_clinic (business, channel `6b1ef3e6ce80d47a49a2183d`) and TikTok
+@theclearcode_clinic (channel `6b1ef468ce80d47a49a21d00`). Still confirm with `list_channels`
+before sending, in case one was reconnected.
 
 Iris's page: **https://claude.ai/artifact/BKU7xnMuQjsVaMZivHM89D** (slug
 `538f7cde-a74d-4b37-b85d-81f4f5025258`). Its data is in that page's database (collections
