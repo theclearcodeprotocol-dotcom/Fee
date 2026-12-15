@@ -675,6 +675,25 @@ function viewScheduler() {
 }
 
 /* ---------- calendar */
+function prompterText(text) {
+  const out = []; const skip = /^(scorecard|on-screen|on screen|b-roll|film|format|design|to decide|slide|visual)/i;
+  const spoken = /^(hook|setup|body|cta|beat|intro|outro)/i; let mode = null;
+  const hasSay = /(^|\n)\s*(\d+\.\s*)?SAY:/.test(text);
+  for (let raw of text.split("\n")) {
+    let l = raw.trim(); if (!l) continue;
+    const h = l.match(/^#{1,3}\s+(.*)$/);
+    if (h) { mode = skip.test(h[1]) ? "skip" : spoken.test(h[1]) ? "say" : "other"; continue; }
+    if (mode === "skip") continue;
+    if (/^on[ -]screen/i.test(l) || /^filming:/i.test(l) || /^the old carousel/i.test(l)) continue;
+    let m = l.match(/^(?:\d+\.\s*)?SAY:\s*(.*)$/i);
+    if (m) { out.push(m[1]); continue; }
+    if (hasSay) continue;
+    m = l.match(/^voiceover:\s*(.*)$/i); if (m) { out.push(m[1]); continue; }
+    if (/^["\u201c]/.test(l)) { out.push(l); continue; }
+    if (mode === "say" && !/^\*\*/.test(l) && !/^VISUAL:/i.test(l)) out.push(l.replace(/^beat \d+:\s*/i, "").replace(/^\d+\.\s*/, ""));
+  }
+  return out.map((l) => l.replace(/^["\u201c](.*)["\u201d]$/, "$1")).join("\n\n");
+}
 function scriptHtml(text) {
   return text.split(/\n{2,}/).map((block) => {
     const lines = block.split("\n"); const h = lines[0].match(/^#{1,3}\s+(.*)$/);
@@ -721,7 +740,7 @@ function drawer() {
     <div class="row small" style="margin:10px 0 18px"><span class="badge b-red">${esc(e.format)}</span>${e.platforms.map((x) => `<span class="badge b-pink">${x === "instagram" ? "Instagram" : "TikTok"}</span>`).join("")}<span class="badge st-${esc(shownStatus(e))}">${esc(shownStatus(e))}</span><span class="muted">${e.source === "script" ? "from /script" : "added by hand"}</span></div>
     ${(() => { const n = nextStep(e); return `<div class="nextstep"><span class="label" style="color:var(--red)">${n.mine ? "next step for you" : "next step"}</span><div style="margin-top:4px">${esc(n.text)}</div></div>`; })()}
     <div class="box stack" style="gap:10px;background:rgba(255,215,222,.55)"><div><div class="label">hook</div><p class="quote">“${esc(e.hook)}”</p></div><div><div class="label">angle</div><div>${esc(e.angle || "—")}</div></div><div><div class="label">call to action</div><div>${esc(e.cta || "—")}</div></div></div>
-    <h3 style="margin-top:22px">script</h3><div class="script">${e.script ? scriptHtml(e.script) : '<p class="muted">no script yet — use /script in claude for this one.</p>'}</div>
+    <div class="row" style="margin-top:22px;justify-content:space-between;align-items:center"><h3 style="margin:0">script</h3>${e.script && e.format === "reel" ? `<button class="btn ghost sm" data-act="copy" data-v="${esc(prompterText(e.script))}">copy for teleprompter</button>` : ""}</div><div class="script">${e.script ? scriptHtml(e.script) : '<p class="muted">no script yet — use /script in claude for this one.</p>'}</div>
     <h3 style="margin-top:22px">caption</h3>
     ${caps ? `${post ? `<p class="small muted">in the scheduler: ${esc(post.status.replace("_", " "))}</p>` : '<p class="small muted">from /script — used when you schedule it.</p>'}${e.platforms.map((p) => `<div class="label" style="margin-top:10px">${p === "instagram" ? "Instagram" : "TikTok"}</div><div class="box pre small">${esc((caps || {})[p] || "—")}</div>`).join("")}` : '<p class="muted small">no caption yet — it’s written when you schedule this.</p>'}
   </aside>`;
