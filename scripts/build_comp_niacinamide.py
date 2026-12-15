@@ -174,24 +174,28 @@ p_above = at("anything") - 0.05
 p_face4 = SEGS[9]["start"]                 # "so save this"
 p_end = at("who") - 0.05
 
+# no full-frame pages (user, 15 Dec: the glances were at a phone teleprompter, keep the face on screen).
+# The same points ride as pop-ups: short panels over the hair (top ~420), list cards on the chest (top ~980).
+def crow(items):
+    return "".join(f'<div class="tx row" data-at="{t - 0.05:.3f}">{txt}</div>' for t, txt in items)
+
+
 pop(0.0, p_hook - 0.02, panel("Myth buster", "Niacinamide + vitamin C?", cls="hook"), reveal="none", fade_out=False)
-page(p_hook, p_worry, '<div class="tx eyebrow">Niacinamide + vitamin C</div><div class="tx ep-title">But you<br><i>can.</i></div>', cls="")
-page(p_worry, p_when, '<div class="tx eyebrow">The worry</div><div class="tx ep-lead">together they turn into</div>'
-     + rows([(at("nicotinic"), '<span class="big">nicotinic acid</span>'), (at("flushing"), '+ flushing')]), cls="cream")
-page(p_when, p_face2, '<div class="tx eyebrow">But only</div><div class="tx ep-lead">it only happens</div>'
-     + rows([(at("high"), "at high heat"), (at("long"), "over long periods"),
-             (at("client's"), "<s>in a client's bathroom</s>"), (at("not", at("bathroom")), "<s>on their skin</s>")]), cls="")
+pop(p_hook, p_worry - p_hook - 0.02, panel("Niacinamide + vitamin C", "But you <i>can.</i>", cls="hook"), reveal="wipe", sound="whoosh-short", vol=0.15)
+pop(at("nicotinic") - 0.1, p_when - at("nicotinic") + 0.08, card("The worry", crow([(at("nicotinic"), "<b>nicotinic acid</b>"), (at("flushing"), "+ flushing")]), cls="list"),
+    reveal="wipe", sound="click-soft", vol=0.15)
+pop(p_when, p_face2 - p_when - 0.02, card("But only", crow([(at("high"), "at high heat"), (at("long"), "over long periods"),
+    (at("client's"), "<s>in a client's bathroom</s>"), (at("not", at("bathroom")), "<s>on their skin</s>")]), cls="list"),
+    reveal="wipe", sound="click-soft", vol=0.15)
 pop(at("stable") - 0.08, p_pairs - at("stable") + 0.04, word("stable + gentle"), reveal="rise", sound="click-soft", vol=0.15)
-page(p_pairs, p_face3, '<div class="tx eyebrow">Niacinamide</div><div class="tx ep-lead">pairs well with</div>'
-     + rows([(at("vitamin", p_pairs), "vitamin C"), (at("retinoids"), "retinoids"), (at("acids"), "acids")]), cls="cream")
+pop(at("vitamin", p_pairs) - 0.1, p_face3 - at("vitamin", p_pairs) + 0.1, card("Pairs well with", crow([(at("vitamin", p_pairs), "vitamin C"), (at("retinoids"), "retinoids"), (at("acids"), "acids")]), cls="list"),
+    reveal="wipe", sound="click-soft", vol=0.15)
 pop(at("5") - 0.05, p_above - at("5") + 0.03,
     '<div class="in numeral"><span class="tx n">5–10%</span><span class="tx n-unit">the sweet spot</span></div>',
     reveal="rise", sound="click-soft", vol=0.15)
-page(p_above, p_face4, '<div class="tx eyebrow">Anything above</div>'
-     + rows([(at("10", p_above), '<span class="big">10%</span>'), (at("adds"), "adds no proven benefit")]), cls="")
+pop(p_above, p_face4 - p_above - 0.02, panel("Anything above 10%", "adds no proven benefit", cls="hook"), reveal="wipe", sound="click-soft", vol=0.15)
 pop(at("save") - 0.05, p_end - at("save") + 0.03, word("save this"), reveal="rise", sound="click-soft", vol=0.15)
-page(p_end, TOTAL, '<div class="tx eyebrow">Clear evidence</div><div class="tx ep-title sm">Save this for the next client who asks.</div>'
-     '<div class="tx ep-sub">the full paper is in clear evidence</div>', cls="", sound="click-soft")
+pop(p_end, TOTAL - p_end - 0.02, panel("Clear evidence", "the full paper is in clear evidence", cls="hook"), reveal="wipe", sound="click-soft", vol=0.15, fade_out=False)
 endpage = ""
 
 # red curtain wipes at the two section changes (bold only)
@@ -264,7 +268,7 @@ html, body {{ width:1080px; height:1920px; overflow:hidden; background:#000; }}
 .panel.slim .p-main {{ font-size:58px; }}
 .pop .in.panel.hook {{ width:900px; white-space:normal; top:420px; }}
 .pop .in.panel.slim {{ top:1060px; white-space:normal; width:900px; }}
-.pop .in.card.list {{ top:980px; width:880px; }}
+.pop .in.card.list {{ top:380px; width:880px; }}  /* above the head: in this clip the face sits low when reading the teleprompter */
 .card.list .row {{ font-size:32px; padding:13px 0 11px; }}
 .panel.hook .p-main {{ font-size:62px; }}
 .row s {{ text-decoration-thickness:3px; text-decoration-color:var(--red); color:rgba(90,58,51,.7); }}
