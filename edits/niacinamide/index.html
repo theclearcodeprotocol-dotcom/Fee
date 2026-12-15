@@ -120,6 +120,28 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#000; }
 .ep-b .ep-sub { margin-top:40px; font-size:40px; }
 .cv { position:absolute; inset:0; background:var(--red); display:grid; place-items:center; }
 .cv-mark { font:900 200px/1 var(--serif); color:var(--cream); letter-spacing:-0.05em; }
+/* ---- frosted glass look (user, 15 Dec: "I love the frosted glass") ---- */
+.panel, .card, .pop .in.word, .pop .in.numeral { background:rgba(242,240,224,.72); -webkit-backdrop-filter:blur(22px) saturate(1.1);
+  backdrop-filter:blur(22px) saturate(1.1); border-radius:34px; box-shadow:0 20px 60px rgba(60,20,10,.14); color:var(--red); }
+.panel::after, .card::after { display:none; }
+.panel { text-align:left; padding:44px 56px 48px; white-space:normal; }
+.panel .eyebrow, .card .eyebrow { justify-content:flex-start; color:var(--red); opacity:.8; font:500 28px/1 var(--sans);
+  letter-spacing:.14em; border:none; padding-bottom:0; }
+.panel .p-main, .panel.hook .p-main { font:900 70px/1.08 var(--serif); letter-spacing:-0.05em; margin-top:16px; color:var(--red); }
+.panel .p-main i { font-style:italic; }
+.card { padding:44px 56px 40px; }
+.row, .card.list .row { border:none; font:900 60px/1.1 var(--serif); letter-spacing:-0.05em; color:var(--red); padding:14px 0 0; }
+.row b { font-weight:900; }
+.row s, .card.list .row s { font:400 42px/1.4 var(--sans); letter-spacing:0; color:var(--ink); opacity:.6;
+  text-decoration-thickness:3px; text-decoration-color:var(--red); }
+.pop .in.panel.hook, .pop .in.card.list { top:380px; width:860px; }
+#p1 .p-main { font-size:60px; }  /* keep "vitamin C?" on one line */
+.pop .in.word { top:400px; padding:34px 60px 40px; }
+.w { font:900 96px/1 var(--serif); letter-spacing:-0.05em; text-shadow:none; }
+.rule { display:none; }
+.pop .in.numeral { top:380px; padding:40px 70px 44px; display:flex; flex-direction:column-reverse; align-items:center; gap:18px; }
+.n, .pop .in.numeral .n { font:900 190px/0.9 var(--serif); font-style:normal; letter-spacing:-0.06em; text-shadow:none; }
+.n-unit { font:500 28px/1 var(--sans); letter-spacing:.14em; opacity:.8; text-shadow:none; padding:0; }
 </style>
 </head>
 <body>
@@ -147,7 +169,7 @@ function shot(a, b, sc) {  // framing set on the cut, then a slow push for the l
 }
 function wipe(host, t) {
   const box = host + " .in";
-  tl.fromTo(box, { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.55, ease: "expo.out", immediateRender: false }, t);
+  tl.fromTo(box, { opacity: 0, y: 24, scale: 0.985 }, { opacity: 1, y: 0, scale: 1, duration: 0.6, ease: "expo.out", immediateRender: false }, t);
   const txt = document.querySelectorAll(host + " .in > .tx:not([data-at])");
   if (txt.length) tl.fromTo(txt, { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.6, ease: "expo.out", stagger: 0.07, immediateRender: false }, t + 0.12);
 }
