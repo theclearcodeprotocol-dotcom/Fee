@@ -142,6 +142,7 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#000; }
 .pop .in.numeral { top:380px; padding:40px 70px 44px; display:flex; flex-direction:column-reverse; align-items:center; gap:18px; }
 .n, .pop .in.numeral .n { font:900 190px/0.9 var(--serif); font-style:normal; letter-spacing:-0.06em; text-shadow:none; }
 .n-unit { font:500 28px/1 var(--sans); letter-spacing:.14em; opacity:.8; text-shadow:none; padding:0; }
+#cap0 { top:780px; }
 </style>
 </head>
 <body>
@@ -197,7 +198,9 @@ function cap(sel, s, e) {
   if (e - s > 0.32) tl.to(sel, { opacity: 0, duration: 0.08, ease: "power1.in" }, e - 0.08);
   tl.set(sel, { opacity: 0, visibility: "hidden" }, e);
 }
-shot(0.000, 1.600, 1.35);
+tl.set("#cam", {transformOrigin: "50% 27.8%"}, 0);
+shot(0.000, 1.600, 1.6);
+tl.set("#cam", {transformOrigin: "50% 36%"}, 1.600);
 shot(1.600, 4.967, 1.0);
 shot(4.967, 6.667, 1.06);
 shot(6.667, 9.867, 1.0);

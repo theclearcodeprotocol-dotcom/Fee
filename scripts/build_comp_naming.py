@@ -107,7 +107,10 @@ for i, t in enumerate(changes):
         # she is still settling back from pausing the teleprompter for the first half-second:
         # open close in, then cut to the normal framing on "sounds"
         t_open = at("sounds") - 0.04
-        frame_js.append(f'shot(0.000, {t_open:.3f}, 1.35);')
+        # 1.6x anchored high, so the hand coming forward with the mic sits below the frame
+        frame_js.append('tl.set("#cam", {transformOrigin: "50% 27.8%"}, 0);')
+        frame_js.append(f'shot(0.000, {t_open:.3f}, 1.6);')
+        frame_js.append(f'tl.set("#cam", {{transformOrigin: "50% 36%"}}, {t_open:.3f});')
         t = t_open
     frame_js.append(f'shot({t:.3f}, {nxt:.3f}, {sc});')
 
@@ -362,6 +365,7 @@ html, body {{ width:1080px; height:1920px; overflow:hidden; background:#000; }}
 .pop .in.numeral {{ top:380px; padding:40px 70px 44px; display:flex; flex-direction:column-reverse; align-items:center; gap:18px; }}
 .n, .pop .in.numeral .n {{ font:900 190px/0.9 var(--serif); font-style:normal; letter-spacing:-0.06em; text-shadow:none; }}
 .n-unit {{ font:500 28px/1 var(--sans); letter-spacing:.14em; opacity:.8; text-shadow:none; padding:0; }}
+#cap0 {{ top:780px; }}
 </style>
 </head>
 <body>
