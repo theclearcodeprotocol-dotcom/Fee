@@ -13,7 +13,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { approvalKey } from "./approval-key.mjs";
 
-const BRAND = "7976989", TZ = "Europe/London";
+const BRAND = process.env.METRICOOL_BRAND || "7976989", TZ = "Europe/London";
 const dir = process.argv[2];
 if (!dir) { console.error("usage: node scripts/online/posts-ready.mjs <posts dir>"); process.exit(1); }
 
