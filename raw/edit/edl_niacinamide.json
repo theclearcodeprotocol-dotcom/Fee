@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "sources": {
+    "niacinamide": "/home/user/Fee/raw/niacinamide.mp4"
+  },
+  "ranges": [
+    {
+      "source": "niacinamide",
+      "start": 2.74,
+      "end": 5.63,
+      "beat": "HOOK",
+      "quote": "you can't use niacinamide with vitamin C,",
+      "output_start": 0.0,
+      "output_duration": 2.9
+    },
+    {
+      "source": "niacinamide",
+      "start": 5.98,
+      "end": 6.87,
+      "beat": "HOOK",
+      "quote": "but you can.",
+      "output_start": 2.9,
+      "output_duration": 0.9
+    },
+    {
+      "source": "niacinamide",
+      "start": 28.42,
+      "end": 31.45,
+      "beat": "WORRY",
+      "quote": "The worry is that together they turn into",
+      "output_start": 3.8,
+      "output_duration": 3.033
+    },
+    {
+      "source": "niacinamide",
+      "start": 31.68,
+      "end": 34.47,
+      "beat": "WORRY",
+      "quote": "nicotinic acid and cause a flushing.",
+      "output_start": 6.833,
+      "output_duration": 2.8
+    },
+    {
+      "source": "niacinamide",
+      "start": 34.76,
+      "end": 38.13,
+      "beat": "HEAT",
+      "quote": "And this only happens over high heat over long periods of time,",
+      "output_start": 9.633,
+      "output_duration": 3.4
+    },
+    {
+      "source": "niacinamide",
+      "start": 38.44,
+      "end": 42.03,
+      "beat": "HEAT",
+      "quote": "so definitely not in a client's bathroom and not on their skin.",
+      "output_start": 13.033,
+      "output_duration": 3.6
+    },
+    {
+      "source": "niacinamide",
+      "start": 42.52,
+      "end": 48.93,
+      "beat": "STABLE",
+      "quote": "So niacinamide is stable and gentle, and it does pair well with vitamin C, retinoids, and acids.",
+      "output_start": 16.633,
+      "output_duration": 6.433
+    },
+    {
+      "source": "niacinamide",
+      "start": 54.62,
+      "end": 58.23,
+      "beat": "PERCENT",
+      "quote": "For niacinamide, 5 to 10% is the sweet spot.",
+      "output_start": 23.067,
+      "output_duration": 3.633
+    },
+    {
+      "source": "niacinamide",
+      "start": 58.66,
+      "end": 62.19,
+      "beat": "PERCENT",
+      "quote": "Anything above 10% adds no proven benefit.",
+      "output_start": 26.7,
+      "output_duration": 3.533
+    },
+    {
+      "source": "niacinamide",
+      "start": 62.46,
+      "end": 63.63,
+      "beat": "CTA",
+      "quote": "So save this",
+      "output_start": 30.233,
+      "output_duration": 1.2
+    },
+    {
+      "source": "niacinamide",
+      "start": 63.76,
+      "end": 65.15,
+      "beat": "CTA",
+      "quote": "for the next client",
+      "output_start": 31.433,
+      "output_duration": 1.4
+    },
+    {
+      "source": "niacinamide",
+      "start": 65.279,
+      "end": 68.93,
+      "beat": "CTA",
+      "quote": "who asks you about niacinamide and vitamin C.",
+      "output_start": 32.833,
+      "output_duration": 3.667
+    }
+  ],
+  "grade": "null,scale=1440:2560:flags=lanczos",
+  "overlays": [],
+  "total_duration_s": 36.5
+}
