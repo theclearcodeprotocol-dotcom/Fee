@@ -55,6 +55,10 @@ CLIPS = {  # (beat, first word start, last word end) in source seconds, in outpu
         ("S1", 4.86, 9.60), ("S2", 9.94, 14.46), ("S3", 14.60, 18.58),
         ("S4", 18.96, 24.12), ("S5", 24.62, 30.90), ("CTA", 31.02, 36.60),
     ],
+    "naming": [  # my programme: naming it (filmed 15 Dec); second "two jobs" take, the restarted CTA's final take
+        ("HOOK", 1.58, 6.52), ("JOBS", 21.42, 30.86), ("PLAIN", 31.20, 37.04),
+        ("REAL", 39.80, 50.22), ("BOOKLET", 56.54, 68.82), ("CTA", 88.20, 92.84),
+    ],
     "niacinamide": [  # Clear Evidence: niacinamide + vitamin c myth (filmed 15 Dec); third "worry" take, "the niacinamide--" restart dropped
         ("HOOK", 2.78, 6.80),
         ("WORRY", 28.46, 34.40),
@@ -141,7 +145,7 @@ for beat, s, e, run in spans:
 edl = {"version": 1, "sources": {CLIP: str(Path(f"raw/{CLIP}.mp4").resolve())},
        "ranges": out, "grade": "null"  # no grade: keep the lighting as filmed (user, 3 Dec 2026)
                 
-                 + (",scale=1440:2560:flags=lanczos" if CLIP in ("launch-step2", "plan-step1", "nurture-step3", "evidence-step", "newhome", "why-created", "retinoids", "five-signs", "niacinamide") else ""),
+                 + (",scale=1440:2560:flags=lanczos" if CLIP in ("launch-step2", "plan-step1", "nurture-step3", "evidence-step", "newhome", "why-created", "retinoids", "five-signs", "niacinamide", "naming") else ""),
        "overlays": [], "total_duration_s": round(t, 3)}
 json.dump(edl, open(edit / f"edl_{CLIP}.json", "w"), indent=2)
 for r in out:
