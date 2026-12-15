@@ -103,6 +103,12 @@ for i, t in enumerate(changes):
         sc = cycle[(i + 1) % len(cycle)]
     prev = sc
     nxt = changes[i + 1] if i + 1 < len(changes) else TOTAL
+    if i == 0:
+        # she is still settling back from pausing the teleprompter for the first half-second:
+        # open close in, then cut to the normal framing on "sounds"
+        t_open = at("sounds") - 0.04
+        frame_js.append(f'shot(0.000, {t_open:.3f}, 1.35);')
+        t = t_open
     frame_js.append(f'shot({t:.3f}, {nxt:.3f}, {sc});')
 
 # ---------------------------------------------------------------- pop-ups
