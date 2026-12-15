@@ -1,0 +1,750 @@
+{
+ "segments": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 2.9,
+   "beat": "HOOK"
+  },
+  {
+   "i": 1,
+   "start": 2.9,
+   "end": 3.8,
+   "beat": "HOOK"
+  },
+  {
+   "i": 2,
+   "start": 3.8,
+   "end": 6.833,
+   "beat": "WORRY"
+  },
+  {
+   "i": 3,
+   "start": 6.833,
+   "end": 9.633,
+   "beat": "WORRY"
+  },
+  {
+   "i": 4,
+   "start": 9.633,
+   "end": 13.033,
+   "beat": "HEAT"
+  },
+  {
+   "i": 5,
+   "start": 13.033,
+   "end": 16.633,
+   "beat": "HEAT"
+  },
+  {
+   "i": 6,
+   "start": 16.633,
+   "end": 23.067,
+   "beat": "STABLE"
+  },
+  {
+   "i": 7,
+   "start": 23.067,
+   "end": 26.7,
+   "beat": "PERCENT"
+  },
+  {
+   "i": 8,
+   "start": 26.7,
+   "end": 30.233,
+   "beat": "PERCENT"
+  },
+  {
+   "i": 9,
+   "start": 30.233,
+   "end": 31.433,
+   "beat": "CTA"
+  },
+  {
+   "i": 10,
+   "start": 31.433,
+   "end": 32.833,
+   "beat": "CTA"
+  },
+  {
+   "i": 11,
+   "start": 32.833,
+   "end": 36.5,
+   "beat": "CTA"
+  }
+ ],
+ "words": [
+  {
+   "id": "w0",
+   "text": "you",
+   "start": 0.04,
+   "end": 0.16,
+   "seg": 0
+  },
+  {
+   "id": "w1",
+   "text": "can't",
+   "start": 0.24,
+   "end": 0.54,
+   "seg": 0
+  },
+  {
+   "id": "w2",
+   "text": "use",
+   "start": 0.68,
+   "end": 0.84,
+   "seg": 0
+  },
+  {
+   "id": "w3",
+   "text": "niacinamide",
+   "start": 0.9,
+   "end": 1.82,
+   "seg": 0
+  },
+  {
+   "id": "w4",
+   "text": "with",
+   "start": 1.88,
+   "end": 2.04,
+   "seg": 0
+  },
+  {
+   "id": "w5",
+   "text": "vitamin",
+   "start": 2.14,
+   "end": 2.56,
+   "seg": 0
+  },
+  {
+   "id": "w6",
+   "text": "C,",
+   "start": 2.64,
+   "end": 2.82,
+   "seg": 0
+  },
+  {
+   "id": "w7",
+   "text": "but",
+   "start": 2.94,
+   "end": 3.2,
+   "seg": 1
+  },
+  {
+   "id": "w8",
+   "text": "you",
+   "start": 3.32,
+   "end": 3.4,
+   "seg": 1
+  },
+  {
+   "id": "w9",
+   "text": "can.",
+   "start": 3.46,
+   "end": 3.72,
+   "seg": 1
+  },
+  {
+   "id": "w10",
+   "text": "The",
+   "start": 3.84,
+   "end": 3.92,
+   "seg": 2
+  },
+  {
+   "id": "w11",
+   "text": "worry",
+   "start": 3.98,
+   "end": 4.3,
+   "seg": 2
+  },
+  {
+   "id": "w12",
+   "text": "is",
+   "start": 4.42,
+   "end": 4.66,
+   "seg": 2
+  },
+  {
+   "id": "w13",
+   "text": "that",
+   "start": 4.72,
+   "end": 4.84,
+   "seg": 2
+  },
+  {
+   "id": "w14",
+   "text": "together",
+   "start": 4.9,
+   "end": 5.42,
+   "seg": 2
+  },
+  {
+   "id": "w15",
+   "text": "they",
+   "start": 5.54,
+   "end": 5.8,
+   "seg": 2
+  },
+  {
+   "id": "w16",
+   "text": "turn",
+   "start": 5.88,
+   "end": 6.22,
+   "seg": 2
+  },
+  {
+   "id": "w17",
+   "text": "into",
+   "start": 6.3,
+   "end": 6.76,
+   "seg": 2
+  },
+  {
+   "id": "w18",
+   "text": "nicotinic",
+   "start": 6.873,
+   "end": 7.592,
+   "seg": 3
+  },
+  {
+   "id": "w19",
+   "text": "acid",
+   "start": 7.772,
+   "end": 8.213,
+   "seg": 3
+  },
+  {
+   "id": "w20",
+   "text": "and",
+   "start": 8.313,
+   "end": 8.453,
+   "seg": 3
+  },
+  {
+   "id": "w21",
+   "text": "cause",
+   "start": 8.673,
+   "end": 8.933,
+   "seg": 3
+  },
+  {
+   "id": "w22",
+   "text": "a",
+   "start": 8.993,
+   "end": 9.033,
+   "seg": 3
+  },
+  {
+   "id": "w23",
+   "text": "flushing.",
+   "start": 9.093,
+   "end": 9.553,
+   "seg": 3
+  },
+  {
+   "id": "w24",
+   "text": "And",
+   "start": 9.673,
+   "end": 9.733,
+   "seg": 4
+  },
+  {
+   "id": "w25",
+   "text": "this",
+   "start": 9.793,
+   "end": 9.953,
+   "seg": 4
+  },
+  {
+   "id": "w26",
+   "text": "only",
+   "start": 10.033,
+   "end": 10.213,
+   "seg": 4
+  },
+  {
+   "id": "w27",
+   "text": "happens",
+   "start": 10.273,
+   "end": 10.753,
+   "seg": 4
+  },
+  {
+   "id": "w28",
+   "text": "over",
+   "start": 10.833,
+   "end": 11.013,
+   "seg": 4
+  },
+  {
+   "id": "w29",
+   "text": "high",
+   "start": 11.113,
+   "end": 11.333,
+   "seg": 4
+  },
+  {
+   "id": "w30",
+   "text": "heat",
+   "start": 11.413,
+   "end": 11.693,
+   "seg": 4
+  },
+  {
+   "id": "w31",
+   "text": "over",
+   "start": 11.773,
+   "end": 11.933,
+   "seg": 4
+  },
+  {
+   "id": "w32",
+   "text": "long",
+   "start": 11.973,
+   "end": 12.173,
+   "seg": 4
+  },
+  {
+   "id": "w33",
+   "text": "periods",
+   "start": 12.233,
+   "end": 12.493,
+   "seg": 4
+  },
+  {
+   "id": "w34",
+   "text": "of",
+   "start": 12.513,
+   "end": 12.593,
+   "seg": 4
+  },
+  {
+   "id": "w35",
+   "text": "time,",
+   "start": 12.653,
+   "end": 12.933,
+   "seg": 4
+  },
+  {
+   "id": "w36",
+   "text": "so",
+   "start": 13.073,
+   "end": 13.173,
+   "seg": 5
+  },
+  {
+   "id": "w37",
+   "text": "definitely",
+   "start": 13.213,
+   "end": 13.633,
+   "seg": 5
+  },
+  {
+   "id": "w38",
+   "text": "not",
+   "start": 13.753,
+   "end": 14.073,
+   "seg": 5
+  },
+  {
+   "id": "w39",
+   "text": "in",
+   "start": 14.113,
+   "end": 14.173,
+   "seg": 5
+  },
+  {
+   "id": "w40",
+   "text": "a",
+   "start": 14.213,
+   "end": 14.253,
+   "seg": 5
+  },
+  {
+   "id": "w41",
+   "text": "client's",
+   "start": 14.293,
+   "end": 14.633,
+   "seg": 5
+  },
+  {
+   "id": "w42",
+   "text": "bathroom",
+   "start": 14.693,
+   "end": 15.253,
+   "seg": 5
+  },
+  {
+   "id": "w43",
+   "text": "and",
+   "start": 15.313,
+   "end": 15.393,
+   "seg": 5
+  },
+  {
+   "id": "w44",
+   "text": "not",
+   "start": 15.573,
+   "end": 15.833,
+   "seg": 5
+  },
+  {
+   "id": "w45",
+   "text": "on",
+   "start": 15.893,
+   "end": 15.993,
+   "seg": 5
+  },
+  {
+   "id": "w46",
+   "text": "their",
+   "start": 16.033,
+   "end": 16.173,
+   "seg": 5
+  },
+  {
+   "id": "w47",
+   "text": "skin.",
+   "start": 16.233,
+   "end": 16.553,
+   "seg": 5
+  },
+  {
+   "id": "w48",
+   "text": "So",
+   "start": 16.673,
+   "end": 16.753,
+   "seg": 6
+  },
+  {
+   "id": "w49",
+   "text": "niacinamide",
+   "start": 16.813,
+   "end": 17.633,
+   "seg": 6
+  },
+  {
+   "id": "w50",
+   "text": "is",
+   "start": 17.713,
+   "end": 17.833,
+   "seg": 6
+  },
+  {
+   "id": "w51",
+   "text": "stable",
+   "start": 17.973,
+   "end": 18.313,
+   "seg": 6
+  },
+  {
+   "id": "w52",
+   "text": "and",
+   "start": 18.353,
+   "end": 18.453,
+   "seg": 6
+  },
+  {
+   "id": "w53",
+   "text": "gentle,",
+   "start": 18.513,
+   "end": 18.993,
+   "seg": 6
+  },
+  {
+   "id": "w54",
+   "text": "and",
+   "start": 19.073,
+   "end": 19.153,
+   "seg": 6
+  },
+  {
+   "id": "w55",
+   "text": "it",
+   "start": 19.193,
+   "end": 19.293,
+   "seg": 6
+  },
+  {
+   "id": "w56",
+   "text": "does",
+   "start": 19.333,
+   "end": 19.573,
+   "seg": 6
+  },
+  {
+   "id": "w57",
+   "text": "pair",
+   "start": 19.653,
+   "end": 19.853,
+   "seg": 6
+  },
+  {
+   "id": "w58",
+   "text": "well",
+   "start": 19.933,
+   "end": 20.113,
+   "seg": 6
+  },
+  {
+   "id": "w59",
+   "text": "with",
+   "start": 20.153,
+   "end": 20.293,
+   "seg": 6
+  },
+  {
+   "id": "w60",
+   "text": "vitamin",
+   "start": 20.353,
+   "end": 20.773,
+   "seg": 6
+  },
+  {
+   "id": "w61",
+   "text": "C,",
+   "start": 20.853,
+   "end": 21.013,
+   "seg": 6
+  },
+  {
+   "id": "w62",
+   "text": "retinoids,",
+   "start": 21.173,
+   "end": 21.893,
+   "seg": 6
+  },
+  {
+   "id": "w63",
+   "text": "and",
+   "start": 22.093,
+   "end": 22.273,
+   "seg": 6
+  },
+  {
+   "id": "w64",
+   "text": "acids.",
+   "start": 22.473,
+   "end": 22.973,
+   "seg": 6
+  },
+  {
+   "id": "w65",
+   "text": "For",
+   "start": 23.107,
+   "end": 23.407,
+   "seg": 7
+  },
+  {
+   "id": "w66",
+   "text": "niacinamide,",
+   "start": 23.507,
+   "end": 24.327,
+   "seg": 7
+  },
+  {
+   "id": "w67",
+   "text": "5",
+   "start": 24.547,
+   "end": 24.867,
+   "seg": 7
+  },
+  {
+   "id": "w68",
+   "text": "to",
+   "start": 24.927,
+   "end": 24.987,
+   "seg": 7
+  },
+  {
+   "id": "w69",
+   "text": "10%",
+   "start": 25.047,
+   "end": 25.607,
+   "seg": 7
+  },
+  {
+   "id": "w70",
+   "text": "is",
+   "start": 25.667,
+   "end": 25.787,
+   "seg": 7
+  },
+  {
+   "id": "w71",
+   "text": "the",
+   "start": 25.807,
+   "end": 25.907,
+   "seg": 7
+  },
+  {
+   "id": "w72",
+   "text": "sweet",
+   "start": 25.967,
+   "end": 26.167,
+   "seg": 7
+  },
+  {
+   "id": "w73",
+   "text": "spot.",
+   "start": 26.247,
+   "end": 26.607,
+   "seg": 7
+  },
+  {
+   "id": "w74",
+   "text": "Anything",
+   "start": 26.74,
+   "end": 27.14,
+   "seg": 8
+  },
+  {
+   "id": "w75",
+   "text": "above",
+   "start": 27.2,
+   "end": 27.5,
+   "seg": 8
+  },
+  {
+   "id": "w76",
+   "text": "10%",
+   "start": 27.56,
+   "end": 28.24,
+   "seg": 8
+  },
+  {
+   "id": "w77",
+   "text": "adds",
+   "start": 28.32,
+   "end": 28.56,
+   "seg": 8
+  },
+  {
+   "id": "w78",
+   "text": "no",
+   "start": 28.78,
+   "end": 28.94,
+   "seg": 8
+  },
+  {
+   "id": "w79",
+   "text": "proven",
+   "start": 29.06,
+   "end": 29.48,
+   "seg": 8
+  },
+  {
+   "id": "w80",
+   "text": "benefit.",
+   "start": 29.66,
+   "end": 30.16,
+   "seg": 8
+  },
+  {
+   "id": "w81",
+   "text": "So",
+   "start": 30.273,
+   "end": 30.413,
+   "seg": 9
+  },
+  {
+   "id": "w82",
+   "text": "save",
+   "start": 30.493,
+   "end": 30.873,
+   "seg": 9
+  },
+  {
+   "id": "w83",
+   "text": "this",
+   "start": 30.953,
+   "end": 31.333,
+   "seg": 9
+  },
+  {
+   "id": "w84",
+   "text": "for",
+   "start": 31.473,
+   "end": 31.573,
+   "seg": 10
+  },
+  {
+   "id": "w85",
+   "text": "the",
+   "start": 31.613,
+   "end": 31.713,
+   "seg": 10
+  },
+  {
+   "id": "w86",
+   "text": "next",
+   "start": 31.793,
+   "end": 32.253,
+   "seg": 10
+  },
+  {
+   "id": "w87",
+   "text": "client",
+   "start": 32.373,
+   "end": 32.753,
+   "seg": 10
+  },
+  {
+   "id": "w88",
+   "text": "who",
+   "start": 32.873,
+   "end": 33.034,
+   "seg": 11
+  },
+  {
+   "id": "w89",
+   "text": "asks",
+   "start": 33.154,
+   "end": 33.554,
+   "seg": 11
+  },
+  {
+   "id": "w90",
+   "text": "you",
+   "start": 33.654,
+   "end": 33.854,
+   "seg": 11
+  },
+  {
+   "id": "w91",
+   "text": "about",
+   "start": 33.954,
+   "end": 34.294,
+   "seg": 11
+  },
+  {
+   "id": "w92",
+   "text": "niacinamide",
+   "start": 34.474,
+   "end": 35.254,
+   "seg": 11
+  },
+  {
+   "id": "w93",
+   "text": "and",
+   "start": 35.314,
+   "end": 35.434,
+   "seg": 11
+  },
+  {
+   "id": "w94",
+   "text": "vitamin",
+   "start": 35.614,
+   "end": 36.094,
+   "seg": 11
+  },
+  {
+   "id": "w95",
+   "text": "C.",
+   "start": 36.214,
+   "end": 36.414,
+   "seg": 11
+  }
+ ]
+}
