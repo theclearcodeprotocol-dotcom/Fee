@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 NAME = "lifestyle"
 OUT = ROOT / "edits" / NAME / "index.html"
-TOTAL = 25.7
+TOTAL = 24.1  # the first, failed tap on the Lifestyle tile (raw 4.47-6.07s) is cut out
 
 # reuse the house frosted glass styles from the naming reel
 src = (ROOT / "edits/naming/index.html").read_text()
@@ -27,12 +27,12 @@ style += """
 CARDS = [  # start, end, eyebrow, main, extra class, sub/dots html
     (0.0, 4.0, "For your clients' skin",
      "The biggest thing affecting it might not happen in <i>your treatment room</i>", "long", ""),
-    (4.0, 8.6, "New in clear evidence", "The lifestyle pillar", "",
+    (4.0, 7.4, "New in clear evidence", "The lifestyle pillar", "",
      '<div class="dots"><span>sleep</span><b>·</b><span>stress</span><b>·</b><span>food</span><b>·</b><span>exercise</span></div>'),
-    (8.6, 13.0, "Out now", "Sleep and skin", "", '<div class="p-sub">what the research actually shows</div>'),
-    (13.0, 17.4, "Lands this week", "The impact of <i>stress</i> on skin", "", ""),
-    (17.4, 21.4, "Before the new year", "Food <i>and</i> exercise", "", ""),
-    (21.4, TOTAL, "Clear evidence", "Start your reading with <i>7&nbsp;days free</i>", "", '<div class="p-sub">link in bio</div>'),
+    (7.4, 11.4, "Out now", "Sleep and skin", "", '<div class="p-sub">what the research actually shows</div>'),
+    (11.4, 15.8, "Lands this week", "The impact of <i>stress</i> on skin", "", ""),
+    (15.8, 19.8, "Before the new year", "Food <i>and</i> exercise", "", ""),
+    (19.8, TOTAL, "Clear evidence", "Start your reading with <i>7&nbsp;days free</i>", "", '<div class="p-sub">link in bio</div>'),
 ]
 
 pops, js, sfx = [], [], []
@@ -50,7 +50,7 @@ for i, (s, e, eb, main, cls, extra) in enumerate(CARDS, 1):
     if i < len(CARDS):
         js.append(f'tl.to("#p{i} .in", {{ opacity: 0, y: -10, duration: 0.35, ease: "power2.in" }}, {e - 0.37:.3f});')
 # the four topics tick in one by one while the Lifestyle tile is tapped
-for k, t in enumerate([4.7, 5.4, 6.1, 6.8]):
+for k, t in enumerate([4.6, 5.15, 5.7, 6.25]):
     js.append(f'tl.fromTo("#p2 .dots span:nth-of-type({k + 1})", {{ opacity: 0, y: 10 }}, '
               f'{{ opacity: 1, y: 0, duration: 0.45, ease: "expo.out", immediateRender: false }}, {t});')
 
@@ -69,7 +69,7 @@ html = f"""<!doctype html>
 <body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{TOTAL}" data-width="1080" data-height="1920">
   <div id="cam">
-    <video id="footage" class="clip" src="footage/lifestyle-1080.mp4" data-start="0" data-duration="{TOTAL}" data-track-index="0"
+    <video id="footage" class="clip" src="footage/lifestyle-1080-v2.mp4" data-start="0" data-duration="{TOTAL}" data-track-index="0"
       playsinline muted></video>
   </div>
   {"".join(pops)}
