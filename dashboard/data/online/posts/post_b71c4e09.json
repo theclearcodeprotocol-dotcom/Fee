@@ -1,6 +1,6 @@
 {
   "approvalKey": "1e7be104c044b0",
-  "approvedAt": "2026-12-11T11:40:00.032Z",
+  "approvedAt": "2026-12-11T15:56:00.000Z",
   "calendarEntryId": "cal_5e96c909",
   "captionSource": "edited",
   "captions": {
@@ -23,7 +23,22 @@
     "instagram",
     "tiktok"
   ],
+  "results": {
+    "instagram": {
+      "at": "2026-12-11T15:56:00Z",
+      "error": "Publication date cannot be in the past (12:30 slot passed before send)",
+      "id": 464122398,
+      "ok": true,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7976989&openWithPostUuid=8782915052798559556"
+    },
+    "tiktok": {
+      "at": "2026-12-11T15:56:00Z",
+      "id": 464122488,
+      "ok": true,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7976989&openWithPostUuid=-2731459530732188800"
+    }
+  },
   "scheduledFor": "2026-12-11T18:30:00.000Z",
-  "status": "approved",
+  "status": "in_metricool",
   "title": "clear evidence: the skin barrier, bricks and mortar (carousel)"
 }
