@@ -99,6 +99,15 @@ CLIPS = {  # (beat, first word start, last word end) in source seconds, in outpu
         ("DOORS", 99.88, 102.78),
         ("CTA", 113.68, 118.42),
     ],
+    "further-testing": [  # further testing: when an acne client isn't improving (filmed 15 Dec); restarts on the test list and the gp line dropped
+        ("HOOK", 1.94, 5.76),
+        ("ONE", 6.38, 11.56),
+        ("TWO", 12.22, 15.20),
+        ("THREE", 15.84, 16.62), ("THREE", 20.84, 28.50),
+        ("TESTS", 44.34, 46.78), ("TESTS", 49.54, 53.44), ("TESTS", 70.48, 74.26),
+        ("GP", 81.90, 91.18),
+        ("CTA", 101.18, 107.90),
+    ],
     "evidence-step": [  # Clear Evidence: one take, long reading pauses removed, the false start "with what," dropped
         ("HOOK", 1.50, 5.42),
         ("SETUP", 11.06, 26.46),

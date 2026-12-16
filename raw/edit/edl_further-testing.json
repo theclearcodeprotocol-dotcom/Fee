@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "sources": {
+    "further-testing": "/home/user/Fee/raw/further-testing.mp4"
+  },
+  "ranges": [
+    {
+      "source": "further-testing",
+      "start": 1.9,
+      "end": 5.83,
+      "beat": "HOOK",
+      "quote": "Your acne client isn't improving and you have three options.",
+      "output_start": 0.0,
+      "output_duration": 3.933
+    },
+    {
+      "source": "further-testing",
+      "start": 6.34,
+      "end": 8.109,
+      "beat": "ONE",
+      "quote": "Number one, you keep guessing,",
+      "output_start": 3.933,
+      "output_duration": 1.8
+    },
+    {
+      "source": "further-testing",
+      "start": 8.28,
+      "end": 11.63,
+      "beat": "ONE",
+      "quote": "change the products, change the plan and hope for the best.",
+      "output_start": 5.733,
+      "output_duration": 3.367
+    },
+    {
+      "source": "further-testing",
+      "start": 12.18,
+      "end": 12.87,
+      "beat": "TWO",
+      "quote": "Number two,",
+      "output_start": 9.1,
+      "output_duration": 0.7
+    },
+    {
+      "source": "further-testing",
+      "start": 13.0,
+      "end": 14.13,
+      "beat": "TWO",
+      "quote": "you could send them away",
+      "output_start": 9.8,
+      "output_duration": 1.133
+    },
+    {
+      "source": "further-testing",
+      "start": 14.26,
+      "end": 15.27,
+      "beat": "TWO",
+      "quote": "and lose them.",
+      "output_start": 10.933,
+      "output_duration": 1.033
+    },
+    {
+      "source": "further-testing",
+      "start": 15.8,
+      "end": 16.69,
+      "beat": "THREE",
+      "quote": "And number three,",
+      "output_start": 11.967,
+      "output_duration": 0.9
+    },
+    {
+      "source": "further-testing",
+      "start": 20.8,
+      "end": 22.93,
+      "beat": "THREE",
+      "quote": "you can offer testing in your clinic",
+      "output_start": 12.867,
+      "output_duration": 2.133
+    },
+    {
+      "source": "further-testing",
+      "start": 23.06,
+      "end": 26.87,
+      "beat": "THREE",
+      "quote": "so that the next step is planned around more information",
+      "output_start": 15.0,
+      "output_duration": 3.833
+    },
+    {
+      "source": "further-testing",
+      "start": 27.1,
+      "end": 27.37,
+      "beat": "THREE",
+      "quote": "and",
+      "output_start": 18.833,
+      "output_duration": 0.3
+    },
+    {
+      "source": "further-testing",
+      "start": 27.54,
+      "end": 28.57,
+      "beat": "THREE",
+      "quote": "not a guess.",
+      "output_start": 19.133,
+      "output_duration": 1.033
+    },
+    {
+      "source": "further-testing",
+      "start": 44.3,
+      "end": 46.85,
+      "beat": "TESTS",
+      "quote": "You have the full use of gut health,",
+      "output_start": 20.167,
+      "output_duration": 2.567
+    },
+    {
+      "source": "further-testing",
+      "start": 49.5,
+      "end": 51.55,
+      "beat": "TESTS",
+      "quote": "allergy and intolerance testing",
+      "output_start": 22.733,
+      "output_duration": 2.067
+    },
+    {
+      "source": "further-testing",
+      "start": 52.02,
+      "end": 53.51,
+      "beat": "TESTS",
+      "quote": "and blood testing.",
+      "output_start": 24.8,
+      "output_duration": 1.5
+    },
+    {
+      "source": "further-testing",
+      "start": 70.44,
+      "end": 71.83,
+      "beat": "TESTS",
+      "quote": "With a results guide",
+      "output_start": 26.3,
+      "output_duration": 1.4
+    },
+    {
+      "source": "further-testing",
+      "start": 71.96,
+      "end": 74.33,
+      "beat": "TESTS",
+      "quote": "and specialist support throughout.",
+      "output_start": 27.7,
+      "output_duration": 2.4
+    },
+    {
+      "source": "further-testing",
+      "start": 81.86,
+      "end": 85.07,
+      "beat": "GP",
+      "quote": "Although testing doesn't diagnose acne,",
+      "output_start": 30.1,
+      "output_duration": 3.233
+    },
+    {
+      "source": "further-testing",
+      "start": 85.52,
+      "end": 88.09,
+      "beat": "GP",
+      "quote": "anything medical should still go to their GP,",
+      "output_start": 33.333,
+      "output_duration": 2.6
+    },
+    {
+      "source": "further-testing",
+      "start": 88.4,
+      "end": 89.65,
+      "beat": "GP",
+      "quote": "but it gives you both",
+      "output_start": 35.933,
+      "output_duration": 1.267
+    },
+    {
+      "source": "further-testing",
+      "start": 89.84,
+      "end": 91.25,
+      "beat": "GP",
+      "quote": "more to work with.",
+      "output_start": 37.2,
+      "output_duration": 1.433
+    },
+    {
+      "source": "further-testing",
+      "start": 101.14,
+      "end": 103.65,
+      "beat": "CTA",
+      "quote": "So if you want to offer testing in your clinic,",
+      "output_start": 38.633,
+      "output_duration": 2.533
+    },
+    {
+      "source": "further-testing",
+      "start": 103.78,
+      "end": 107.97,
+      "beat": "CTA",
+      "quote": "you can now apply. The link is in our bio to join us.",
+      "output_start": 41.167,
+      "output_duration": 4.2
+    }
+  ],
+  "grade": "null",
+  "overlays": [],
+  "total_duration_s": 45.367
+}
