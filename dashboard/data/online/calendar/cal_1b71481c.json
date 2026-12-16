@@ -1,0 +1,21 @@
+{
+  "angle": "a 5–6 second last-call b-roll for the evening: laptop closing, one line of text",
+  "captions": {
+    "instagram": "6 hours left 🖤\n\nblack friday prices on the clear code protocol and clear evidence end at midnight. for skin specialists and acne specialists ready to run an acne programme in their skin clinic.\n\nlink in bio.",
+    "tiktok": "6 hours left 🖤 black friday prices end at midnight. link on our instagram @theclearcode_ #acnespecialist #skinclinic #theclearcode"
+  },
+  "cta": "link in bio before midnight.",
+  "date": "2026-11-30",
+  "format": "reel",
+  "hook": "6 hours left.",
+  "id": "cal_1b71481c",
+  "platforms": [
+    "instagram",
+    "tiktok"
+  ],
+  "script": "## hook (0–3s)\nON SCREEN (first frame): 6 hours left.\nVISUAL: the Protocol course page on the iPad or laptop.\n\n## setup (3–10s)\nNo talking. VISUAL: you close the laptop / iPad cover, switch off the desk lamp.\n\n## body (10–45s)\n(not needed: 5–6 seconds)\n\n## cta (last 3s)\nON SCREEN: black friday prices end at midnight · link in bio\n\n## on-screen text\n- 6 hours left.\n- black friday prices end at midnight · link in bio\n\n## b-roll / visuals\nFilm it any time over the weekend (it doesn't need to be Monday evening). Portrait, phone propped at desk height.",
+  "source": "script",
+  "status": "scripted",
+  "time": "18:00",
+  "title": "b-roll: last call"
+}

@@ -52,14 +52,212 @@
       "date": "2026-11-10",
       "follows": 0,
       "saves": 0,
-      "views": 234
+      "views": 235
+    },
+    {
+      "date": "2026-11-11",
+      "follows": 1,
+      "saves": 2,
+      "views": 701
+    },
+    {
+      "date": "2026-11-12",
+      "follows": 3,
+      "saves": 0,
+      "views": 284
+    },
+    {
+      "date": "2026-11-13",
+      "follows": 5,
+      "saves": 8,
+      "views": 957
+    },
+    {
+      "date": "2026-11-14",
+      "follows": 2,
+      "saves": 1,
+      "views": 304
+    },
+    {
+      "date": "2026-11-15",
+      "follows": 0,
+      "saves": 0,
+      "views": 330
+    },
+    {
+      "date": "2026-11-16",
+      "follows": 0,
+      "saves": 0,
+      "views": 354
+    },
+    {
+      "date": "2026-11-17",
+      "follows": 1,
+      "saves": 0,
+      "views": 591
+    },
+    {
+      "date": "2026-11-18",
+      "follows": 2,
+      "saves": 0,
+      "views": 247
+    },
+    {
+      "date": "2026-11-19",
+      "follows": 2,
+      "saves": 0,
+      "views": 867
+    },
+    {
+      "date": "2026-11-20",
+      "follows": 2,
+      "saves": 2,
+      "views": 475
+    },
+    {
+      "date": "2026-11-21",
+      "follows": 2,
+      "saves": 0,
+      "views": 167
+    },
+    {
+      "date": "2026-11-22",
+      "follows": 12,
+      "saves": 0,
+      "views": 686
+    },
+    {
+      "date": "2026-11-23",
+      "follows": 5,
+      "saves": 0,
+      "views": 1178
+    },
+    {
+      "date": "2026-11-24",
+      "follows": 2,
+      "saves": 0,
+      "views": 418
+    },
+    {
+      "date": "2026-11-25",
+      "follows": 5,
+      "saves": 1,
+      "views": 535
+    },
+    {
+      "date": "2026-11-26",
+      "follows": 1,
+      "saves": 0,
+      "views": 374
+    },
+    {
+      "date": "2026-11-27",
+      "follows": 3,
+      "saves": 0,
+      "views": 592
+    },
+    {
+      "date": "2026-11-28",
+      "follows": 2,
+      "saves": 0,
+      "views": 301
+    },
+    {
+      "date": "2026-11-29",
+      "follows": 2,
+      "saves": 0,
+      "views": 18
+    },
+    {
+      "date": "2026-11-30",
+      "follows": 4,
+      "saves": 0,
+      "views": 291
+    },
+    {
+      "date": "2026-12-01",
+      "follows": 1,
+      "saves": 0,
+      "views": 184
+    },
+    {
+      "date": "2026-12-02",
+      "follows": 2,
+      "saves": 0,
+      "views": 36
+    },
+    {
+      "date": "2026-12-03",
+      "follows": 4,
+      "saves": 1,
+      "views": 398
+    },
+    {
+      "date": "2026-12-04",
+      "follows": 5,
+      "saves": 0,
+      "views": 800
+    },
+    {
+      "date": "2026-12-05",
+      "follows": 1,
+      "saves": 0,
+      "views": 62
+    },
+    {
+      "date": "2026-12-06",
+      "follows": 2,
+      "saves": 0,
+      "views": 149
+    },
+    {
+      "date": "2026-12-07",
+      "follows": 2,
+      "saves": 0,
+      "views": 281
+    },
+    {
+      "date": "2026-12-08",
+      "follows": 2,
+      "saves": 0,
+      "views": 501
+    },
+    {
+      "date": "2026-12-09",
+      "follows": 0,
+      "saves": 0,
+      "views": 39
+    },
+    {
+      "date": "2026-12-10",
+      "follows": 2,
+      "saves": 0,
+      "views": 11
+    },
+    {
+      "date": "2026-12-11",
+      "follows": 1,
+      "saves": 4,
+      "views": 321
+    },
+    {
+      "date": "2026-12-12",
+      "follows": 2,
+      "saves": 0,
+      "views": 124
+    },
+    {
+      "date": "2026-12-13",
+      "follows": 0,
+      "saves": 0,
+      "views": 103
     }
   ],
   "handle": "@theclearcode_",
   "meta": {
     "sample": false,
     "source": "metricool (instagram)",
-    "updatedAt": "2026-11-12T05:34:35.314Z"
+    "updatedAt": "2026-12-15T04:52:46.096Z"
   },
   "reels": [
     {
@@ -68,13 +266,126 @@
       "hook": "Phase 2 of The Clear Code Protocol is on its way…",
       "id": "17941897410384889",
       "postedAt": "2026-11-03T18:19:25.000Z",
-      "reach": 226,
+      "reach": 236,
       "saves": 0,
       "shares": 0,
-      "skipRate": 70.4,
+      "skipRate": 69.3,
       "title": "Phase 2 of The Clear Code Protocol is on its way…",
       "url": "https://www.instagram.com/reel/DfSf-8nx1qv/",
-      "views": 387
+      "views": 402
+    },
+    {
+      "comments": 0,
+      "follows": 0,
+      "hook": "skin specialists, if you're still building an acne treatment plan from scratch for every client, this one's for you.",
+      "id": "18103492274430518",
+      "postedAt": "2026-11-12T18:09:20.000Z",
+      "reach": 253,
+      "saves": 0,
+      "shares": 0,
+      "skipRate": 83.9,
+      "title": "skin specialists, if you're still building an acne treatment plan from scratch f",
+      "url": "https://www.instagram.com/reel/DfpqPK2HOjf/",
+      "views": 352
+    },
+    {
+      "comments": 0,
+      "follows": 0,
+      "hook": "you've built your acne programme.",
+      "id": "18098670836679852",
+      "postedAt": "2026-11-14T18:08:39.000Z",
+      "reach": 144,
+      "saves": 1,
+      "shares": 0,
+      "skipRate": 70.6,
+      "title": "you've built your acne programme. Now it’s time to get bookings.",
+      "url": "https://www.instagram.com/reel/Dfuzz2lFejI/",
+      "views": 209
+    },
+    {
+      "comments": 0,
+      "follows": 0,
+      "hook": "Acne clients rarely quit because of one bad week.",
+      "id": "17979409388934581",
+      "postedAt": "2026-11-17T20:32:46.000Z",
+      "reach": 115,
+      "saves": 0,
+      "shares": 0,
+      "skipRate": 70.8,
+      "title": "Acne clients rarely quit because of one bad week. they quit when they feel alone",
+      "url": "https://www.instagram.com/reel/Df2y5A8Dpnw/",
+      "views": 169
+    },
+    {
+      "comments": 0,
+      "follows": 0,
+      "hook": "be honest: when did you last read a skincare research paper all the way through?",
+      "id": "18111553832219385",
+      "postedAt": "2026-11-19T20:05:38.000Z",
+      "reach": 105,
+      "saves": 0,
+      "shares": 0,
+      "skipRate": 82.8,
+      "title": "be honest: when did you last read a skincare research paper all the way through?",
+      "url": "https://www.instagram.com/reel/Df75KTVErmj/",
+      "views": 148
+    },
+    {
+      "comments": 6,
+      "follows": 0,
+      "hook": "the clear code has a new home 🏡",
+      "id": "18233817949332590",
+      "postedAt": "2026-11-22T12:31:24.000Z",
+      "reach": 124,
+      "saves": 0,
+      "shares": 0,
+      "skipRate": 80.9,
+      "title": "the clear code has a new home 🏡",
+      "url": "https://www.instagram.com/reel/DgCz2nIjlqz/",
+      "views": 186
+    },
+    {
+      "comments": 0,
+      "follows": 0,
+      "hook": "you’ve done the courses.",
+      "id": "17896912494435635",
+      "postedAt": "2026-11-23T12:59:29.000Z",
+      "reach": 185,
+      "saves": 0,
+      "shares": 0,
+      "skipRate": 65.8,
+      "title": "you’ve done the courses. so why isn’t your diary full with acne clients?",
+      "url": "https://www.instagram.com/reel/DgFbNW3xPH5/",
+      "views": 246
+    },
+    {
+      "comments": 2,
+      "follows": 0,
+      "hook": "doors are open.",
+      "id": "18003609540039887",
+      "postedAt": "2026-11-27T17:40:25.000Z",
+      "reach": 294,
+      "saves": 0,
+      "shares": 1,
+      "skipRate": 78.6,
+      "title": "doors are open. here’s what’s inside 🖤",
+      "url": "https://www.instagram.com/reel/DgQO6Emzr3n/",
+      "views": 402
+    },
+    {
+      "comments": 16,
+      "follows": 0,
+      "hook": "every retinoid is a key.",
+      "id": "17976546486186736",
+      "note": "key-and-lock metaphor made retinoids simple; sparked comments and saves as a reusable clinic explainer",
+      "postedAt": "2026-12-03T18:12:15.000Z",
+      "reach": 533,
+      "saves": 1,
+      "shares": 1,
+      "skipRate": 77.9,
+      "title": "every retinoid is a key. but only one of them fits the lock 🔑",
+      "url": "https://www.instagram.com/reel/DgfvXpLu0K3/",
+      "views": 739
     }
   ]
 }

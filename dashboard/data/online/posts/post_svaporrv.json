@@ -18,7 +18,21 @@
     "instagram",
     "tiktok"
   ],
+  "results": {
+    "instagram": {
+      "at": "2026-12-16T04:27:00.000Z",
+      "id": 470571471,
+      "ok": true,
+      "url": "https://app.metricool.com/planner/calendar?blogId=7976989&openWithPostUuid=3556272435533070673"
+    },
+    "tiktok": {
+      "at": "2026-12-16T04:28:00.000Z",
+      "id": 470572016,
+      "ok": true,
+      "url": "https://app.metricool.com/planner/calendar?blogId=7976989&openWithPostUuid=4761866887316590378"
+    }
+  },
   "scheduledFor": "2026-12-20T12:30:00.000Z",
-  "status": "approved",
+  "status": "in_metricool",
   "title": "my programme: naming it"
 }
