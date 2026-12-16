@@ -1,4 +1,6 @@
 {
+  "approvalKey": "16fd1ea6bf2fe1",
+  "approvedAt": "2026-12-16T21:54:12.703Z",
   "calendarEntryId": "cal_fts_nextstep",
   "captionSource": "script",
   "captions": {
@@ -17,6 +19,6 @@
     "tiktok"
   ],
   "scheduledFor": "2026-12-22T18:00:00.000Z",
-  "status": "pending_approval",
+  "status": "approved",
   "title": "further testing: when an acne client isn't improving"
 }

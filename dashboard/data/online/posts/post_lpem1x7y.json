@@ -1,8 +1,10 @@
 {
+  "approvalKey": "0e3fcaf88a7248",
+  "approvedAt": "2026-12-16T21:52:47.254Z",
   "calendarEntryId": "cal_lifestyle1",
-  "captionSource": "script",
+  "captionSource": "edited",
   "captions": {
-    "instagram": "something new is coming to clear evidence 🤍\n\nthis month we're opening a new pillar: lifestyle. four papers on what happens outside the treatment room, from sleep and stress to food and exercise.\n\nsleep and skin is out now and the impact of stress on skin lands this week.\n\nfor skin specialists and acne specialists who want evidence, not trends. start your reading with 7 days free, link in bio.",
+    "instagram": "something new is coming to clear evidence 🤍\n\nthis month we're opening a new pillar: lifestyle. four papers on what happens outside the treatment room, from sleep and stress to food and exercise.\n\nsleep and skin is out now and the impact of stress on skin lands this week.\n\nfor skin specialists who want evidence, not trends. start your reading with 7 days free, link in bio.",
     "tiktok": "a new pillar is coming to clear evidence: lifestyle 🤍 sleep, stress, food and exercise. 7 days free, link on our instagram @theclearcode_ #skinspecialist #theclearcode"
   },
   "cover": "https://drive.usercontent.google.com/download?id=1RmlwIoeHA2GcKYFt_X7B2ucvuAmkLEzh&export=download&confirm=t",
@@ -16,7 +18,7 @@
     "instagram",
     "tiktok"
   ],
-  "scheduledFor": "2026-12-16T20:30:00.000Z",
-  "status": "pending_approval",
+  "scheduledFor": "2026-12-17T09:00:00.000Z",
+  "status": "approved",
   "title": "clear evidence: coming this month in the lifestyle pillar"
 }

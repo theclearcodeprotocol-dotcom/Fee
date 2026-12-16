@@ -1,4 +1,6 @@
 {
+  "approvalKey": "1a14cad5681384",
+  "approvedAt": "2026-12-16T21:53:25.737Z",
   "calendarEntryId": "cal_fe92e3f1",
   "captionSource": "script",
   "captions": {
@@ -21,6 +23,6 @@
     "tiktok"
   ],
   "scheduledFor": "2026-12-20T12:30:00.000Z",
-  "status": "pending_approval",
+  "status": "approved",
   "title": "clear evidence: aha vs bha, what's the difference?"
 }
