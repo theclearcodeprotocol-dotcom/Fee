@@ -1,19 +1,26 @@
 {
   "calendarEntryId": "cal_fe92e3f1",
-  "captionSource": "template",
+  "captionSource": "script",
   "captions": {
-    "instagram": "new year, new routine? not daily acids.\n\nfrom the AHA/BHA paper: 2–3 times a week, match the acid to the concern, pH 3–4; myth 'acids every day'; free trial (schedule ahead)\n\nswipe →\n\nread the full paper free for 7 days. link in bio.\n\n#acnespecialist #skinspecialist #acnetreatment #skinclinic #theclearcode",
-    "tiktok": "new year, new routine? not daily acids. · read the full paper free for 7 days. link in bio. · #acnespecialist #skinspecialist #acnetreatment"
+    "instagram": "aha vs bha: what's the difference? 🤍\n\nboth exfoliate and both are good for acne-prone skin. the difference is where they work. aha (glycolic, lactic, mandelic) loves water, so it works on the surface: think closed comedones, texture, dullness and uneven tone. bha (salicylic acid) loves oil, so it gets into the pore: think congestion, blackheads and oily skin.\n\nand more acid doesn't mean faster results. match the acid to the concern, aim for 2–3 times a week (increasing it can strip the barrier) and spf every day.\n\nsave this for your next consultation. for skin specialists and acne specialists who want evidence, not trends. read the full aha and bha paper free for 7 days, link in bio.",
+    "tiktok": "aha vs bha: what's the difference? 🤍 both are good for acne-prone skin. aha works on the surface, bha gets into the pore. the full paper is free for 7 days, link on our instagram @theclearcode_ #skinspecialist #theclearcode"
   },
   "createdAt": "2026-12-15T15:33:05.030Z",
   "format": "carousel",
   "id": "post_dlrskfvw",
-  "media": [],
+  "media": [
+    "https://drive.usercontent.google.com/download?id=1aSR5qwnl8hKcNdvz10QoEzYvGJjmpiUW&export=download&confirm=t",
+    "https://drive.usercontent.google.com/download?id=14JtXF76h40KRnGOvkg9eDKN8BY-_k3uu&export=download&confirm=t",
+    "https://drive.usercontent.google.com/download?id=1cYwW8_EdO6_OuyOEUrdRhz0SHHfN6mcq&export=download&confirm=t",
+    "https://drive.usercontent.google.com/download?id=1EI4u9kihh8HpeMq9ToEoj1MJ77V9vxJ-&export=download&confirm=t",
+    "https://drive.usercontent.google.com/download?id=1NzaA0lv9h1h6LNSOYcAb--dVCalK9hWF&export=download&confirm=t",
+    "https://drive.usercontent.google.com/download?id=1RXS3zTFZJMiP4GqcpdDsEQ_1yeeeReWh&export=download&confirm=t"
+  ],
   "platforms": [
     "instagram",
     "tiktok"
   ],
-  "scheduledFor": "2027-01-06T12:30:00.000Z",
+  "scheduledFor": "2026-12-20T12:30:00.000Z",
   "status": "pending_approval",
-  "title": "clear evidence: acids, less is more"
+  "title": "clear evidence: aha vs bha, what's the difference?"
 }
