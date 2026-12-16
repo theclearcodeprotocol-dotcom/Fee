@@ -136,6 +136,12 @@ for k in range(len(spans)):
     beat = spans[k][0]
     if beat in TAIL and (k + 1 == len(spans) or spans[k + 1][0] != beat):
         spans[k] = (beat, spans[k][1], spans[k][2] + TAIL[beat], spans[k][3])
+# hard stop for a section's last span: you reach forward to pause the teleprompter right after the word
+CLAMP = {"naming": {"HOOK": 6.46}}.get(CLIP, {})
+for k in range(len(spans)):
+    beat = spans[k][0]
+    if beat in CLAMP and (k + 1 == len(spans) or spans[k + 1][0] != beat):
+        spans[k] = (beat, spans[k][1], min(spans[k][2], CLAMP[beat]), spans[k][3])
 out, t = [], 0.0
 for beat, s, e, run in spans:
     # never overlap the next kept word's lead-in within the same continuous source run
