@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"SS4";src:url(source-serif-4-latin-900-normal.woff2) format("woff2");font-weight:900}
+@font-face{font-family:"SS4";src:url(source-serif-4-latin-900-italic.woff2) format("woff2");font-weight:900;font-style:italic}
+:root{--red:#AE1F14;--cream:#F2F0E0;--pink:#FFD7DE;--deep:#7E150D}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ddd;font-family:Outfit,sans-serif}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;padding:110px 100px;display:flex;flex-direction:column}
+.red{background:var(--red);color:var(--cream)} .cream{background:var(--cream);color:var(--red)} .pink{background:var(--pink);color:var(--red)}
+h1,h2{font-family:SS4;font-weight:900;letter-spacing:-.05em;line-height:.95}
+h1{font-size:150px} h2{font-size:92px}
+.it{font-family:SS4;font-style:italic;font-weight:900;letter-spacing:-.03em}
+.eb{font-size:30px;font-weight:500;letter-spacing:.18em;text-transform:uppercase}
+.body{font-size:40px;line-height:1.35;font-weight:400}
+.foot{position:absolute;left:100px;right:100px;bottom:80px;display:flex;justify-content:space-between;align-items:center;font-size:30px;font-weight:500}
+.logo{font-family:SS4;font-weight:900;letter-spacing:-.05em;font-size:40px}
+.mark{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;font-family:SS4;font-weight:900;font-size:46px;letter-spacing:-.05em}
+.red .mark{background:var(--cream);color:var(--red)} .cream .mark,.pink .mark{background:var(--red);color:var(--cream)}
+.rule{height:3px;background:currentColor;opacity:.25;margin:34px 0}
+.chip{display:inline-block;border:3px solid currentColor;border-radius:999px;padding:12px 28px;font-size:30px;font-weight:500;margin:0 14px 14px 0}
+.row{display:flex;gap:36px;align-items:flex-start;padding:30px 0;border-top:3px solid rgba(174,31,20,.2)}
+.num{font-family:SS4;font-weight:900;font-size:96px;line-height:.8;letter-spacing:-.05em;min-width:80px}
+.tag{font-size:24px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px;opacity:.75}
+.pill{display:flex;justify-content:space-between;align-items:center;padding:28px 40px;border-radius:28px;margin-bottom:18px;font-size:46px;font-family:SS4;font-weight:900;letter-spacing:-.04em}
+.hl{background:var(--pink);color:var(--red);padding:0 14px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.big{font-family:SS4;font-weight:900;letter-spacing:-.05em;font-size:220px;line-height:.85}
+.kv{display:flex;gap:24px;padding:26px 0;border-top:3px solid rgba(174,31,20,.2);font-size:40px;line-height:1.3}
+.kv b{font-weight:600;min-width:250px;font-size:28px;letter-spacing:.14em;text-transform:uppercase;padding-top:8px;opacity:.8}
+</style></head><body>
+
+<!-- 1 cover -->
+<section class="s red" id="s1">
+  <div class="eb" style="color:#FFD7DE">clear evidence · ingredient science</div>
+  <h1 style="margin-top:230px;font-size:190px">aha vs bha.</h1>
+  <h2 style="margin-top:36px;font-size:96px"><span class="hl">what's the difference?</span></h2>
+  <div class="foot"><span class="logo">clear evidence.</span><span>swipe →</span></div>
+</section>
+
+<!-- 2 the short answer -->
+<section class="s cream" id="s2" style="justify-content:center">
+  <div class="eb">the short answer</div>
+  <h2 style="margin:36px 0 44px;font-size:104px">both exfoliate.<br>the difference is <span class="it">where they work.</span></h2>
+  <p class="body">aha works on the surface. bha gets into the pore.</p>
+  <div class="foot"><span class="logo">clear evidence.</span><span class="mark">c.</span></div>
+</section>
+
+<!-- 3 aha -->
+<section class="s pink" id="s3" style="justify-content:center">
+  <div class="eb">alpha hydroxy acids</div>
+  <div class="big" style="margin:40px 0 20px">aha</div>
+  <p class="it" style="font-size:58px;line-height:1.1;margin-bottom:40px">water-loving, so it works on the surface.</p>
+  <div class="kv"><b>examples</b><span>glycolic, lactic, mandelic</span></div>
+  <div class="kv"><b>best for</b><span>texture, dullness and uneven tone</span></div>
+  <div class="foot"><span class="logo">clear evidence.</span><span class="mark">c.</span></div>
+</section>
+
+<!-- 4 bha -->
+<section class="s pink" id="s4" style="justify-content:center">
+  <div class="eb">beta hydroxy acid</div>
+  <div class="big" style="margin:40px 0 20px">bha</div>
+  <p class="it" style="font-size:58px;line-height:1.1;margin-bottom:40px">oil-loving, so it gets into the pore.</p>
+  <div class="kv"><b>example</b><span>salicylic acid</span></div>
+  <div class="kv"><b>best for</b><span>congestion, blackheads, oily and acne-prone skin</span></div>
+  <div class="foot"><span class="logo">clear evidence.</span><span class="mark">c.</span></div>
+</section>
+
+<!-- 5 the myth -->
+<section class="s cream" id="s5" style="justify-content:center">
+  <div class="eb">myth buster</div>
+  <h2 style="margin:36px 0 50px">more acid ≠<br><span class="it">faster results.</span></h2>
+  <div class="row"><div class="num">1</div><div class="body">match the acid to the concern, not the trend.</div></div>
+  <div class="row"><div class="num">2</div><div class="body">start at 2–3 times a week and build. too much strips the barrier.</div></div>
+  <div class="row"><div class="num">3</div><div class="body">acids make skin more sensitive to the sun. spf every day.</div></div>
+  <div class="foot"><span class="logo">clear evidence.</span><span class="mark">c.</span></div>
+</section>
+
+<!-- 6 cta -->
+<section class="s red" id="s6" style="justify-content:center">
+  <div class="eb" style="color:#FFD7DE">for skin specialists</div>
+  <h1 style="margin:40px 0 50px;font-size:124px">read the full aha and bha paper free for 7&nbsp;days.</h1>
+  <span class="chip" style="align-self:flex-start;font-size:40px;padding:18px 40px;background:#F2F0E0;color:#AE1F14;border-color:#F2F0E0">link in bio</span>
+  <div class="foot"><span class="logo">the clear code.</span><span class="mark">c.</span></div>
+</section>
+</body></html>
