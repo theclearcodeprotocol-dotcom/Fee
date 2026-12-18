@@ -37,7 +37,7 @@ Only posts Fee approved on Iris's page go out. Never approve one yourself.
    it as needing re-approval) and set those back to `pending_approval` with `if_version`.
 3. For each post and each of its platforms with a connected channel:
    - Upload each media link with `upload_asset` (wait until ready with `list_assets`).
-   - `create_post` with `channelId`, `schedulingType: "automatic"`,
+   - `create_post` with `channelId`, `schedulingType: "notification"` (a reminder, so Fee posts from the Buffer app and adds audio and the location),
      `mode: "customScheduled"`, `dueAt` = `scheduledFor` in UK time with its offset,
      `text` = that platform's caption, the assets, and:
      - Instagram reel (one video): `metadata.instagram = {type: "reel", shouldShareToFeed: true}`;

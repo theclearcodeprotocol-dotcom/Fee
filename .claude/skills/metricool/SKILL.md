@@ -73,6 +73,8 @@ send one that `posts-ready` doesn't list.
    - **Platform not connected:** don't call Metricool. Record
      `results.<platform> = {"ok": false, "error": "<platform> isn't connected in metricool", "at": now}`.
    - **Otherwise:** call `createScheduledPost` with `blogId`, `date` and `info` passed through
+     (`info.autoPublish` is `false`: Metricool sends Fee a reminder to post from its app so she
+     can add trending audio; never switch it to automatic unless she asks)
      unchanged. On success, record
      `results.<platform> = {"ok": true, "id": <id>, "url": <plannerUrl>, "at": now}`.
    - **On error:** don't retry with changed content. Record `{"ok": false, "error": <message>}`

@@ -25,7 +25,7 @@ function zoned(iso) {
 }
 function info(p, platform) {
   return {
-    autoPublish: true, descendants: [], draft: false, firstCommentText: "", hasNotReadNotes: false,
+    autoPublish: false, descendants: [], draft: false, firstCommentText: "", hasNotReadNotes: false,
     media: p.media, mediaAltText: [], providers: [{ network: platform }],
     publicationDate: { dateTime: zoned(p.scheduledFor).local, timezone: TZ },
     shortener: false, smartLinkData: { ids: [] }, text: p.captions[platform] ?? "",

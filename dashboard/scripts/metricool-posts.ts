@@ -22,7 +22,7 @@ const [cmd, ...args] = process.argv.slice(2);
 function info(post: ScheduledPost, platform: Platform) {
   const { local } = zoned(post.scheduledFor);
   return {
-    autoPublish: true,
+    autoPublish: false, // reminder: Fee posts from the Metricool app so she can add trending audio
     descendants: [],
     draft: false,
     firstCommentText: "",
